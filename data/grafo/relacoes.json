@@ -65069,6 +65069,18 @@
       "arquivo": "data/normas/dep/2026/dep-142.md"
     },
     {
+      "id": "DEP 143/2026",
+      "tipo": "DEP",
+      "numero": "143",
+      "ano": "2026",
+      "data_ato": "26/11/2026",
+      "data_promulgacao": "26/11/2026",
+      "data_publicacao_dou": "02/12/2026",
+      "situacao": "vigente",
+      "ementa": "Aprova a abertura do Processo Administrativo de Regulação, em Anexo, com dispensa de Análise de Impacto Regulatório (AIR) e de Consulta Pública (CP) previstas, conforme deliberado em reunião.",
+      "arquivo": "data/normas/dep/2026/dep-143.md"
+    },
+    {
       "id": "DEP 144/2026",
       "tipo": "DEP",
       "numero": "144",
@@ -65103,6 +65115,18 @@
       "situacao": "vigente",
       "ementa": "Retira o efeito suspensivo do recurso a especificado, mantendo os termos da decisão recorrida até a deliberação recursal, e eu, Diretor-Presidente, determino a sua publicação.",
       "arquivo": "data/normas/dep/2026/dep-146.md"
+    },
+    {
+      "id": "DEP 147/2026",
+      "tipo": "DEP",
+      "numero": "147",
+      "ano": "2026",
+      "data_ato": "01/12/2026",
+      "data_promulgacao": "01/12/2026",
+      "data_publicacao_dou": "02/12/2026",
+      "situacao": "vigente",
+      "ementa": "Torna pública as Decisões Administrativas referentes aos processos relacionados.",
+      "arquivo": "data/normas/dep/2026/dep-147.md"
     },
     {
       "id": "DEP 15/2026",
@@ -93511,6 +93535,18 @@
       "situacao": "vigente",
       "ementa": "Extrato do Contrato nº 20/2026, celebrado entre a Agência Nacional de Vigilância Sanitária e a Gpbr Participações Ltda",
       "arquivo": "data/normas/exc/2026/exc-25.md"
+    },
+    {
+      "id": "EXC 27/2026",
+      "tipo": "EXC",
+      "numero": "27",
+      "ano": "2026",
+      "data_ato": "24/11/2026",
+      "data_promulgacao": "24/11/2026",
+      "data_publicacao_dou": "02/12/2026",
+      "situacao": "vigente",
+      "ementa": "Extrato do Contrato nº 27/2026, celebrado entre a Agência Nacional de Vigilância Sanitária e a empresa Normatel Engenharia Ltda.",
+      "arquivo": "data/normas/exc/2026/exc-27.md"
     },
     {
       "id": "EXC 3/2026",
@@ -138575,6 +138611,66 @@
       "situacao": "vigente",
       "ementa": "Autoriza o afastamento do país de servidor da Agência Nacional de Vigilância Sanitária - Anvisa, para participar da Conferência de Inauguração da Autoridade de Hong Kong (Centre for Medical Products Regulation - CMPR) e em da reunião bilateral com o Departamento de Saúde de Hong Kong e em visita destinada a conhecer o ecossistema de inovação médica de Hong Kong,em Hong Kong.",
       "arquivo": "data/normas/portaria/2026/portaria-1325.md"
+    },
+    {
+      "id": "PORTARIA 1332/2026",
+      "tipo": "PORTARIA",
+      "numero": "1332",
+      "ano": "2026",
+      "data_ato": "01/12/2026",
+      "data_promulgacao": "01/12/2026",
+      "data_publicacao_dou": "02/12/2026",
+      "situacao": "vigente",
+      "ementa": "Designa, servidor da Agência Nacional de Vigilância Sanitária - Anvisa, para exercer o encargo de substituto de Coordenador, da Coordenação de Imprensa e Jornalismo, da Assessoria de Comunicação, do Gabinete do Diretor-Presidente.",
+      "arquivo": "data/normas/portaria/2026/portaria-1332.md"
+    },
+    {
+      "id": "PORTARIA 1333/2026",
+      "tipo": "PORTARIA",
+      "numero": "1333",
+      "ano": "2026",
+      "data_ato": "01/12/2026",
+      "data_promulgacao": "01/12/2026",
+      "data_publicacao_dou": "02/12/2026",
+      "situacao": "vigente",
+      "ementa": "Designa, servidor da Agência Nacional de Vigilância Sanitária - Anvisa, para exercer o encargo de substituto de Coordenador Estadual, da Coordenação Estadual de Vigilância Sanitária de PAF do Ceará.",
+      "arquivo": "data/normas/portaria/2026/portaria-1333.md"
+    },
+    {
+      "id": "PORTARIA 1334/2026",
+      "tipo": "PORTARIA",
+      "numero": "1334",
+      "ano": "2026",
+      "data_ato": "01/12/2026",
+      "data_promulgacao": "01/12/2026",
+      "data_publicacao_dou": "02/12/2026",
+      "situacao": "vigente",
+      "ementa": "Autoriza o afastamento do país de servidor da Agência Nacional de Vigilância Sanitária - Anvisa, para participação em evento internacional.",
+      "arquivo": "data/normas/portaria/2026/portaria-1334.md"
+    },
+    {
+      "id": "PORTARIA 1335/2026",
+      "tipo": "PORTARIA",
+      "numero": "1335",
+      "ano": "2026",
+      "data_ato": "01/12/2026",
+      "data_promulgacao": "01/12/2026",
+      "data_publicacao_dou": "02/12/2026",
+      "situacao": "vigente",
+      "ementa": "Autoriza o afastamento do país de servidor da Agência Nacional de Vigilância Sanitária - Anvisa, para realização de inspeção sanitária internacional.",
+      "arquivo": "data/normas/portaria/2026/portaria-1335.md"
+    },
+    {
+      "id": "PORTARIA 1336/2026",
+      "tipo": "PORTARIA",
+      "numero": "1336",
+      "ano": "2026",
+      "data_ato": "01/12/2026",
+      "data_promulgacao": "01/12/2026",
+      "data_publicacao_dou": "02/12/2026",
+      "situacao": "vigente",
+      "ementa": "Autoriza o afastamento do país de servidor da Agência Nacional de Vigilância Sanitária - Anvisa, para realização de inspeção sanitária internacional.",
+      "arquivo": "data/normas/portaria/2026/portaria-1336.md"
     },
     {
       "id": "PORTARIA 14/2026",
@@ -433653,6 +433749,54 @@
       "arquivo": "data/normas/re/2026/re-4712.md"
     },
     {
+      "id": "RE 4716/2026",
+      "tipo": "RE",
+      "numero": "4716",
+      "ano": "2026",
+      "data_ato": "01/12/2026",
+      "data_promulgacao": "01/12/2026",
+      "data_publicacao_dou": "02/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere o pedido de Alteração de Autorização de Funcionamento de Empresas nos setores de saneantes, produtos para saúde, medicamentos, insumos farmacêuticos, cosméticos e farmácias e drogarias, conforme os motivos especificados no anexo desta Resolução.",
+      "arquivo": "data/normas/re/2026/re-4716.md"
+    },
+    {
+      "id": "RE 4717/2026",
+      "tipo": "RE",
+      "numero": "4717",
+      "ano": "2026",
+      "data_ato": "01/12/2026",
+      "data_promulgacao": "01/12/2026",
+      "data_publicacao_dou": "02/12/2026",
+      "situacao": "vigente",
+      "ementa": "Cancela a Autorização de Funcionamento a empresas dos setores de comércio de alimentos, cosméticos, perfumes, produtos de higiene e saúde, e dispensação de medicamentos, conforme especificações no anexo desta Resolução.",
+      "arquivo": "data/normas/re/2026/re-4717.md"
+    },
+    {
+      "id": "RE 4718/2026",
+      "tipo": "RE",
+      "numero": "4718",
+      "ano": "2026",
+      "data_ato": "01/12/2026",
+      "data_promulgacao": "01/12/2026",
+      "data_publicacao_dou": "02/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere petições relacionadas à Coordenação de Pesquisa Clínica em Medicamentos e Produtos Biológicos, conforme anexo.",
+      "arquivo": "data/normas/re/2026/re-4718.md"
+    },
+    {
+      "id": "RE 4719/2026",
+      "tipo": "RE",
+      "numero": "4719",
+      "ano": "2026",
+      "data_ato": "01/12/2026",
+      "data_promulgacao": "01/12/2026",
+      "data_publicacao_dou": "02/12/2026",
+      "situacao": "vigente",
+      "ementa": "Autoriza a implementação das petições relacionadas à Coordenação de Pesquisa Clínica em Medicamentos e Produtos Biológicos, por decurso de prazo, conforme anexo.",
+      "arquivo": "data/normas/re/2026/re-4719.md"
+    },
+    {
       "id": "RE 472/2026",
       "tipo": "RE",
       "numero": "472",
@@ -433663,6 +433807,30 @@
       "situacao": "vigente",
       "ementa": "Concede Cadastramento de filial vinculado à matriz para as Empresas prestadoras de serviços em Portos, Aeroportos, Fronteiras e Recintos Alfandegados conforme anexo desta Resolução.",
       "arquivo": "data/normas/re/2026/re-472.md"
+    },
+    {
+      "id": "RE 4720/2026",
+      "tipo": "RE",
+      "numero": "4720",
+      "ano": "2026",
+      "data_ato": "01/12/2026",
+      "data_promulgacao": "01/12/2026",
+      "data_publicacao_dou": "02/12/2026",
+      "situacao": "vigente",
+      "ementa": "Publica o cancelamento a pedido das petições/processos relacionadas à Coordenação de Pesquisa Clínica em Medicamentos e Produtos Biológicos, conforme anexo.",
+      "arquivo": "data/normas/re/2026/re-4720.md"
+    },
+    {
+      "id": "RE 4721/2026",
+      "tipo": "RE",
+      "numero": "4721",
+      "ano": "2026",
+      "data_ato": "01/12/2026",
+      "data_promulgacao": "01/12/2026",
+      "data_publicacao_dou": "02/12/2026",
+      "situacao": "vigente",
+      "ementa": "Publica a suspensão temporária a pedido das petições/processos relacionadas à Coordenação de Pesquisa Clínica em Medicamentos e Produtos Biológicos, conforme anexo.",
+      "arquivo": "data/normas/re/2026/re-4721.md"
     },
     {
       "id": "RE 473/2026",
