@@ -93549,6 +93549,18 @@
       "arquivo": "data/normas/exc/2026/exc-27.md"
     },
     {
+      "id": "EXC 28/2026",
+      "tipo": "EXC",
+      "numero": "28",
+      "ano": "2026",
+      "data_ato": "24/11/2026",
+      "data_promulgacao": "24/11/2026",
+      "data_publicacao_dou": "03/12/2026",
+      "situacao": "vigente",
+      "ementa": "Extrato do Contrato nº 28/2026, celebrado entre a Agência Nacional de Vigilância Sanitária e a empresa Lanlink Soluções e Comercialização em Informática S/A.",
+      "arquivo": "data/normas/exc/2026/exc-28.md"
+    },
+    {
       "id": "EXC 3/2026",
       "tipo": "EXC",
       "numero": "3",
@@ -100255,6 +100267,18 @@
       "situacao": "vigente",
       "ementa": "",
       "arquivo": "data/normas/nof/2026/nof-2339.md"
+    },
+    {
+      "id": "NOF 6/2026",
+      "tipo": "NOF",
+      "numero": "6",
+      "ano": "2026",
+      "data_ato": "02/12/2026",
+      "data_promulgacao": "02/12/2026",
+      "data_publicacao_dou": "03/12/2026",
+      "situacao": "vigente",
+      "ementa": "Notifica as pessoas físicas e/ou jurídicas relacionadas para que, no prazo de 15 (quinze) dias a contar da data desta publicação, tomem ciência dos seus respectivos débitos pelo presente Edital.",
+      "arquivo": "data/normas/nof/2026/nof-6.md"
     },
     {
       "id": "NOM 123/2023",
@@ -138611,6 +138635,18 @@
       "situacao": "vigente",
       "ementa": "Autoriza o afastamento do país de servidor da Agência Nacional de Vigilância Sanitária - Anvisa, para participar da Conferência de Inauguração da Autoridade de Hong Kong (Centre for Medical Products Regulation - CMPR) e em da reunião bilateral com o Departamento de Saúde de Hong Kong e em visita destinada a conhecer o ecossistema de inovação médica de Hong Kong,em Hong Kong.",
       "arquivo": "data/normas/portaria/2026/portaria-1325.md"
+    },
+    {
+      "id": "PORTARIA 1331/2026",
+      "tipo": "PORTARIA",
+      "numero": "1331",
+      "ano": "2026",
+      "data_ato": "01/12/2026",
+      "data_promulgacao": "01/12/2026",
+      "data_publicacao_dou": "03/12/2026",
+      "situacao": "vigente",
+      "ementa": "Institui o Grupo de Trabalho para Estruturação de Dados em Submissão de Registros e Mudanças Pós- registro de Medicamentos e Produtos Biológicos.",
+      "arquivo": "data/normas/portaria/2026/portaria-1331.md"
     },
     {
       "id": "PORTARIA 1332/2026",
@@ -433831,6 +433867,66 @@
       "situacao": "vigente",
       "ementa": "Publica a suspensão temporária a pedido das petições/processos relacionadas à Coordenação de Pesquisa Clínica em Medicamentos e Produtos Biológicos, conforme anexo.",
       "arquivo": "data/normas/re/2026/re-4721.md"
+    },
+    {
+      "id": "RE 4722/2026",
+      "tipo": "RE",
+      "numero": "4722",
+      "ano": "2026",
+      "data_ato": "01/12/2026",
+      "data_promulgacao": "01/12/2026",
+      "data_publicacao_dou": "03/12/2026",
+      "situacao": "vigente",
+      "ementa": "Concede Autorização de Funcionamento para as Empresas prestadoras de serviços em Portos, Aeroportos, Fronteiras e Recintos Alfandegados conforme anexo desta Resolução.",
+      "arquivo": "data/normas/re/2026/re-4722.md"
+    },
+    {
+      "id": "RE 4723/2026",
+      "tipo": "RE",
+      "numero": "4723",
+      "ano": "2026",
+      "data_ato": "01/12/2026",
+      "data_promulgacao": "01/12/2026",
+      "data_publicacao_dou": "03/12/2026",
+      "situacao": "vigente",
+      "ementa": "Indefere o pedido de Autorização de Funcionamento das Empresas prestadoras de serviços em Portos, Aeroportos, Fronteiras e Recintos Alfandegados conforme anexo desta Resolução.",
+      "arquivo": "data/normas/re/2026/re-4723.md"
+    },
+    {
+      "id": "RE 4724/2026",
+      "tipo": "RE",
+      "numero": "4724",
+      "ano": "2026",
+      "data_ato": "02/12/2026",
+      "data_promulgacao": "02/12/2026",
+      "data_publicacao_dou": "03/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere o pedido de Alteração de Autorização de Funcionamento de Empresas nos setores de saneantes, produtos para saúde, medicamentos, insumos farmacêuticos, cosméticos e farmácias e drogarias, conforme os motivos especificados no anexo desta Resolução.",
+      "arquivo": "data/normas/re/2026/re-4724.md"
+    },
+    {
+      "id": "RE 4725/2026",
+      "tipo": "RE",
+      "numero": "4725",
+      "ano": "2026",
+      "data_ato": "02/12/2026",
+      "data_promulgacao": "02/12/2026",
+      "data_publicacao_dou": "03/12/2026",
+      "situacao": "vigente",
+      "ementa": "Indefere o pedido de Alteração de Autorização de Funcionamento de Empresas nos setores de saneantes, produtos para saúde, medicamentos, insumos farmacêuticos, cosméticos e farmácias e drogarias, conforme os motivos especificados no anexo desta Resolução.",
+      "arquivo": "data/normas/re/2026/re-4725.md"
+    },
+    {
+      "id": "RE 4726/2026",
+      "tipo": "RE",
+      "numero": "4726",
+      "ano": "2026",
+      "data_ato": "02/12/2026",
+      "data_promulgacao": "02/12/2026",
+      "data_publicacao_dou": "03/12/2026",
+      "situacao": "vigente",
+      "ementa": "Cancela a Autorização de Funcionamento a empresas dos setores de comércio de alimentos, cosméticos, perfumes, produtos de higiene e saúde, e dispensação de medicamentos, conforme especificações no anexo desta Resolução.",
+      "arquivo": "data/normas/re/2026/re-4726.md"
     },
     {
       "id": "RE 473/2026",
