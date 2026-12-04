@@ -54933,6 +54933,18 @@
       "arquivo": "data/normas/cpb/2026/cpb-1438.md"
     },
     {
+      "id": "CPB 1440/2026",
+      "tipo": "CPB",
+      "numero": "1440",
+      "ano": "2026",
+      "data_ato": "30/11/2026",
+      "data_promulgacao": "30/11/2026",
+      "data_publicacao_dou": "04/12/2026",
+      "situacao": "vigente",
+      "ementa": "Proposta de Instrução Normativa Anvisa que altera a Instrução Normativa - IN nº 211, de 1º de março de 2023, que estabelece as funções tecnológicas, os limites máximos e as condições de uso para os aditivos alimentares e os coadjuvantes de tecnologia autorizados para uso em alimentos.",
+      "arquivo": "data/normas/cpb/2026/cpb-1440.md"
+    },
+    {
       "id": "CPB 2/2026",
       "tipo": "CPB",
       "numero": "2",
@@ -138707,6 +138719,66 @@
       "situacao": "vigente",
       "ementa": "Autoriza o afastamento do país de servidor da Agência Nacional de Vigilância Sanitária - Anvisa, para realização de inspeção sanitária internacional.",
       "arquivo": "data/normas/portaria/2026/portaria-1336.md"
+    },
+    {
+      "id": "PORTARIA 1337/2026",
+      "tipo": "PORTARIA",
+      "numero": "1337",
+      "ano": "2026",
+      "data_ato": "02/12/2026",
+      "data_promulgacao": "02/12/2026",
+      "data_publicacao_dou": "04/12/2026",
+      "situacao": "vigente",
+      "ementa": "Autoriza o afastamento do país de servidor da Agência Nacional de Vigilância Sanitária - Anvisa, para participação em evento internacional.",
+      "arquivo": "data/normas/portaria/2026/portaria-1337.md"
+    },
+    {
+      "id": "PORTARIA 1338/2026",
+      "tipo": "PORTARIA",
+      "numero": "1338",
+      "ano": "2026",
+      "data_ato": "02/12/2026",
+      "data_promulgacao": "02/12/2026",
+      "data_publicacao_dou": "04/12/2026",
+      "situacao": "vigente",
+      "ementa": "Autoriza o afastamento do país de servidor da Agência Nacional de Vigilância Sanitária - Anvisa, para realização de auditoria internacional.",
+      "arquivo": "data/normas/portaria/2026/portaria-1338.md"
+    },
+    {
+      "id": "PORTARIA 1339/2026",
+      "tipo": "PORTARIA",
+      "numero": "1339",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "04/12/2026",
+      "situacao": "vigente",
+      "ementa": "Autoriza o afastamento do país de servidor da Agência Nacional de Vigilância Sanitária - Anvisa, para participação em evento internacional.",
+      "arquivo": "data/normas/portaria/2026/portaria-1339.md"
+    },
+    {
+      "id": "PORTARIA 1340/2026",
+      "tipo": "PORTARIA",
+      "numero": "1340",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "04/12/2026",
+      "situacao": "vigente",
+      "ementa": "Autoriza o afastamento do país de servidor da Agência Nacional de Vigilância Sanitária - Anvisa, para realização de inspeção sanitária internacional.",
+      "arquivo": "data/normas/portaria/2026/portaria-1340.md"
+    },
+    {
+      "id": "PORTARIA 1341/2026",
+      "tipo": "PORTARIA",
+      "numero": "1341",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "04/12/2026",
+      "situacao": "vigente",
+      "ementa": "Autoriza o afastamento do país de servidor da Agência Nacional de Vigilância Sanitária - Anvisa, para realização de inspeção sanitária internacional.",
+      "arquivo": "data/normas/portaria/2026/portaria-1341.md"
     },
     {
       "id": "PORTARIA 14/2026",
@@ -433929,6 +434001,42 @@
       "arquivo": "data/normas/re/2026/re-4726.md"
     },
     {
+      "id": "RE 4727/2026",
+      "tipo": "RE",
+      "numero": "4727",
+      "ano": "2026",
+      "data_ato": "02/12/2026",
+      "data_promulgacao": "02/12/2026",
+      "data_publicacao_dou": "04/12/2026",
+      "situacao": "vigente",
+      "ementa": "Adota as medidas preventivas estabelecidas no anexo, conforme especificado pela Agência Nacional de Vigilância Sanitária.",
+      "arquivo": "data/normas/re/2026/re-4727.md"
+    },
+    {
+      "id": "RE 4728/2026",
+      "tipo": "RE",
+      "numero": "4728",
+      "ano": "2026",
+      "data_ato": "02/12/2026",
+      "data_promulgacao": "02/12/2026",
+      "data_publicacao_dou": "04/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere petição referente a pesquisa clínica com produto de terapia avançada, conforme anexo.",
+      "arquivo": "data/normas/re/2026/re-4728.md"
+    },
+    {
+      "id": "RE 4729/2026",
+      "tipo": "RE",
+      "numero": "4729",
+      "ano": "2026",
+      "data_ato": "02/12/2026",
+      "data_promulgacao": "02/12/2026",
+      "data_publicacao_dou": "04/12/2026",
+      "situacao": "vigente",
+      "ementa": "Adota as medidas preventivas estabelecidas no anexo, conforme especificado pela Agência Nacional de Vigilância Sanitária.",
+      "arquivo": "data/normas/re/2026/re-4729.md"
+    },
+    {
       "id": "RE 473/2026",
       "tipo": "RE",
       "numero": "473",
@@ -433941,6 +434049,18 @@
       "arquivo": "data/normas/re/2026/re-473.md"
     },
     {
+      "id": "RE 4732/2026",
+      "tipo": "RE",
+      "numero": "4732",
+      "ano": "2026",
+      "data_ato": "02/12/2026",
+      "data_promulgacao": "02/12/2026",
+      "data_publicacao_dou": "04/12/2026",
+      "situacao": "vigente",
+      "ementa": "Adota as medidas preventivas estabelecidas no anexo, conforme especificado pela Agência Nacional de Vigilância Sanitária.",
+      "arquivo": "data/normas/re/2026/re-4732.md"
+    },
+    {
       "id": "RE 474/2026",
       "tipo": "RE",
       "numero": "474",
@@ -433951,6 +434071,42 @@
       "situacao": "vigente",
       "ementa": "Adota as medidas preventivas estabelecidas no anexo, conforme especificado pela Agência Nacional de Vigilância Sanitária.",
       "arquivo": "data/normas/re/2026/re-474.md"
+    },
+    {
+      "id": "RE 4743/2026",
+      "tipo": "RE",
+      "numero": "4743",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "04/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere o pedido de Alteração de Autorização de Funcionamento de Empresas nos setores de saneantes, produtos para saúde, medicamentos, insumos farmacêuticos, cosméticos e farmácias e drogarias, conforme os motivos especificados no anexo desta Resolução.",
+      "arquivo": "data/normas/re/2026/re-4743.md"
+    },
+    {
+      "id": "RE 4744/2026",
+      "tipo": "RE",
+      "numero": "4744",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "04/12/2026",
+      "situacao": "vigente",
+      "ementa": "Indefere o pedido de Alteração de Autorização de Funcionamento de Empresas nos setores de saneantes, produtos para saúde, medicamentos, insumos farmacêuticos, cosméticos e farmácias e drogarias, conforme os motivos especificados no anexo desta Resolução.",
+      "arquivo": "data/normas/re/2026/re-4744.md"
+    },
+    {
+      "id": "RE 4745/2026",
+      "tipo": "RE",
+      "numero": "4745",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "04/12/2026",
+      "situacao": "vigente",
+      "ementa": "Cancela a Autorização de Funcionamento a empresas dos setores de comércio de alimentos, cosméticos, perfumes, produtos de higiene e saúde, e dispensação de medicamentos, conforme especificações no anexo desta Resolução.",
+      "arquivo": "data/normas/re/2026/re-4745.md"
     },
     {
       "id": "RE 475/2026",
@@ -444727,6 +444883,18 @@
       "situacao": "vigente",
       "ementa": "",
       "arquivo": "data/normas/tcm/2026/tcm-29042026.md"
+    },
+    {
+      "id": "TCM 4122026/2026",
+      "tipo": "TCM",
+      "numero": "4122026",
+      "ano": "2026",
+      "data_ato": "02/12/2026",
+      "data_promulgacao": "02/12/2026",
+      "data_publicacao_dou": "04/12/2026",
+      "situacao": "vigente",
+      "ementa": "",
+      "arquivo": "data/normas/tcm/2026/tcm-4122026.md"
     },
     {
       "id": "TCM 5082026/2026",
@@ -482120,6 +482288,11 @@
     {
       "source": "CPB 1438/2026",
       "target": "CPB 1438/2026",
+      "relacao": "cita"
+    },
+    {
+      "source": "CPB 1440/2026",
+      "target": "CPB 1440/2026",
       "relacao": "cita"
     },
     {
