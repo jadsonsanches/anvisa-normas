@@ -1593,7 +1593,69 @@ function gerarHtmlVisualizador(config = {}) {
         }
       });
 
-      alpha *= 0.96;
+      alpha *= 0.975;
+    }
+
+    // Reorganiza, estabiliza (warmup) e centraliza os nós visíveis no viewport
+    function organizarLayoutVisivel(opts) {
+      const reseed = opts && opts.reseed === true;
+      const fit = !opts || opts.fit !== false;
+      const visibleList = nodes.filter(isNodeVisible);
+      const cx = (width || 700) / 2;
+      const cy = (height || 480) / 2;
+
+      if (visibleList.length === 0) {
+        transform = { x: 0, y: 0, scale: 1 };
+        return;
+      }
+
+      if (reseed) {
+        const spacing = visibleList.length <= 1500 ? 18 : 11;
+        for (let i = 0; i < visibleList.length; i++) {
+          const n = visibleList[i];
+          const angle = i * 2.39996;
+          const r = Math.sqrt(i) * spacing;
+          n.x = cx + Math.cos(angle) * r;
+          n.y = cy + Math.sin(angle) * r;
+          n.vx = 0;
+          n.vy = 0;
+        }
+      }
+
+      alpha = 1.0;
+
+      if (visibleList.length <= 1500) {
+        for (let t = 0; t < 120; t++) {
+          stepPhysics();
+        }
+        alpha = Math.max(alpha, 0.25);
+
+        if (fit) {
+          let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+          for (let i = 0; i < visibleList.length; i++) {
+            const n = visibleList[i];
+            if (n.x < minX) minX = n.x;
+            if (n.x > maxX) maxX = n.x;
+            if (n.y < minY) minY = n.y;
+            if (n.y > maxY) maxY = n.y;
+          }
+          const boxW = Math.max(80, maxX - minX);
+          const boxH = Math.max(80, maxY - minY);
+          const pad = 72;
+          const availW = Math.max(120, (width || 700) - pad * 2);
+          const availH = Math.max(120, (height || 480) - pad * 2);
+          const targetScale = Math.min(1.4, Math.max(0.35, Math.min(availW / boxW, availH / boxH)));
+          const boxCenterX = (minX + maxX) / 2;
+          const boxCenterY = (minY + maxY) / 2;
+          transform = {
+            x: cx - boxCenterX * targetScale,
+            y: cy - boxCenterY * targetScale,
+            scale: targetScale
+          };
+        }
+      } else if (fit) {
+        transform = { x: 0, y: 0, scale: 1 };
+      }
     }
 
     // Render loop sob demanda com Viewport Culling e Fast-Path
@@ -1963,10 +2025,9 @@ function gerarHtmlVisualizador(config = {}) {
       applyZoomAt(0.8, width / 2, height / 2);
     });
     document.getElementById('btn-reset-view').addEventListener('click', () => {
-      transform = { x: 0, y: 0, scale: 1 };
       focusedNodeId = null;
       document.getElementById('btn-clear-focus').classList.add('hidden');
-      alpha = 0.8;
+      organizarLayoutVisivel({ reseed: true, fit: true });
       wakeRender();
     });
     document.getElementById('btn-clear-focus').addEventListener('click', () => {
@@ -2394,6 +2455,8 @@ function gerarHtmlVisualizador(config = {}) {
       listRenderLimit = 30;
       currentFilteredList = filtered;
       renderNormsList();
+
+      organizarLayoutVisivel({ reseed: filtered.length <= 1500, fit: true });
     }
 
     let searchDebounceTimer = null;
