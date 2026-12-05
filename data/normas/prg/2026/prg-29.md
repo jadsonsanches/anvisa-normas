@@ -2,7 +2,7 @@
 tipo: "PRG"
 numero: "29"
 ano: "2026"
-data_ato: ""
+data_ato: "06/11/2026"
 data_promulgacao: "06/11/2026"
 data_publicacao_dou: "06/11/2026"
 situacao: "vigente"

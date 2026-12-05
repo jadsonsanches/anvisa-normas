@@ -54933,6 +54933,18 @@
       "arquivo": "data/normas/cpb/2026/cpb-1438.md"
     },
     {
+      "id": "CPB 1439/2026",
+      "tipo": "CPB",
+      "numero": "1439",
+      "ano": "2026",
+      "data_ato": "27/11/2026",
+      "data_promulgacao": "27/11/2026",
+      "data_publicacao_dou": "30/11/2026",
+      "situacao": "vigente",
+      "ementa": "Proposta de Consulta Pública de Resolução da Diretoria Colegiada - RDC para revisar as disposições relativas à importação de produtos sujeitos à vigilância sanitária por pessoa física para uso próprio, com previsão de revogação do Capítulo XII da Resolução da Diretoria Colegiada - RDC nº 81, de 5 de novembro de 2008.",
+      "arquivo": "data/normas/cpb/2026/cpb-1439.md"
+    },
+    {
       "id": "CPB 1440/2026",
       "tipo": "CPB",
       "numero": "1440",
@@ -93541,8 +93553,8 @@
       "tipo": "EXC",
       "numero": "25",
       "ano": "2026",
-      "data_ato": "03/11/2026",
-      "data_promulgacao": "03/11/2026",
+      "data_ato": "27/10/2026",
+      "data_promulgacao": "27/10/2026",
       "data_publicacao_dou": "03/11/2026",
       "situacao": "vigente",
       "ementa": "Extrato do Contrato nº 20/2026, celebrado entre a Agência Nacional de Vigilância Sanitária e a Gpbr Participações Ltda",
@@ -100231,6 +100243,18 @@
       "situacao": "vigente",
       "ementa": "Notifica, pelo presente Edital, a empresa descriminada, para que tome ciência, no prazo de 05 (cinco) dias contados a partir da publicação deste Edital, da decisão proferida no processo relacionado.",
       "arquivo": "data/normas/nof/2026/nof-17.md"
+    },
+    {
+      "id": "NOF 18/2026",
+      "tipo": "NOF",
+      "numero": "18",
+      "ano": "2026",
+      "data_ato": "06/11/2026",
+      "data_promulgacao": "06/11/2026",
+      "data_publicacao_dou": "09/11/2026",
+      "situacao": "vigente",
+      "ementa": "Notifica, pelo presente Edital, a empresa descriminada, para que tome ciência, no prazo de 05 (cinco) dias contados a partir da publicação deste Edital, do Auto de Infração Sanitária - AIS lavrado pela Agência Nacional de Vigilância Sanitária - Anvisa.",
+      "arquivo": "data/normas/nof/2026/nof-18.md"
     },
     {
       "id": "NOF 19/2026",
@@ -138563,6 +138587,18 @@
       "situacao": "vigente",
       "ementa": "Autoriza o afastamento do país de servidor da Agência Nacional de Vigilância Sanitária - Anvisa, para participação em reunião internacional.",
       "arquivo": "data/normas/portaria/2026/portaria-1313.md"
+    },
+    {
+      "id": "PORTARIA 1314/2026",
+      "tipo": "PORTARIA",
+      "numero": "1314",
+      "ano": "2026",
+      "data_ato": "25/11/2026",
+      "data_promulgacao": "25/11/2026",
+      "data_publicacao_dou": "27/11/2026",
+      "situacao": "vigente",
+      "ementa": "Autoriza o afastamento do país de servidor da Agência Nacional de Vigilância Sanitária - Anvisa, para realização de inspeção sanitária internacional.",
+      "arquivo": "data/normas/portaria/2026/portaria-1314.md"
     },
     {
       "id": "PORTARIA 1315/2026",
@@ -444433,6 +444469,18 @@
       "arquivo": "data/normas/tap/2026/tap-62.md"
     },
     {
+      "id": "TAP 63/2026",
+      "tipo": "TAP",
+      "numero": "63",
+      "ano": "2026",
+      "data_ato": "30/11/2026",
+      "data_promulgacao": "30/11/2026",
+      "data_publicacao_dou": "30/11/2026",
+      "situacao": "vigente",
+      "ementa": "Abertura de Processo Administrativo de Regulação para alterar a Resolução da Diretoria Colegiada - RDC nº 275, de 9 de abril de 2019, que dispõe sobre procedimentos para a concessão, alteração e cancelamento da Autorização de Funcionamento (AFE) e de Autorização Especial (AE) de farmácias e drogarias.",
+      "arquivo": "data/normas/tap/2026/tap-63.md"
+    },
+    {
       "id": "TAP 64/2026",
       "tipo": "TAP",
       "numero": "64",
@@ -482396,6 +482444,16 @@
     {
       "source": "CPB 1438/2026",
       "target": "CPB 1438/2026",
+      "relacao": "cita"
+    },
+    {
+      "source": "CPB 1439/2026",
+      "target": "CPB 1439/2026",
+      "relacao": "cita"
+    },
+    {
+      "source": "CPB 1439/2026",
+      "target": "TAP 119/2021",
       "relacao": "cita"
     },
     {
@@ -715386,6 +715444,16 @@
     {
       "source": "TAP 62/2026",
       "target": "RDC 1047/2026",
+      "relacao": "cita"
+    },
+    {
+      "source": "TAP 63/2026",
+      "target": "DEP 144/2026",
+      "relacao": "cita"
+    },
+    {
+      "source": "TAP 63/2026",
+      "target": "RDC 1048/2026",
       "relacao": "cita"
     },
     {
