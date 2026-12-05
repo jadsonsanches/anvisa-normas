@@ -1,6 +1,6 @@
 {
-  "totalNormas": 36278,
-  "vigentes": 35884,
+  "totalNormas": 36287,
+  "vigentes": 35893,
   "revogadas": 394,
   "porTipo": {
     "AAP": 1,
@@ -70,17 +70,17 @@
     "PEN": 28,
     "PIM": 1,
     "PLA": 3,
-    "PORTARIA": 2223,
+    "PORTARIA": 2228,
     "PRD": 1,
     "PRF": 2,
     "PRG": 71,
     "RDC": 449,
-    "RE": 24321,
+    "RE": 24324,
     "REC": 1,
     "REQ": 1,
     "RLT": 13,
     "RQS": 13,
-    "TAP": 381,
+    "TAP": 382,
     "TCM": 48,
     "TCP": 1,
     "TMS": 4,
@@ -88,5 +88,5 @@
     "VAC": 48,
     "VTO": 751
   },
-  "totalRelacoes": 53073
+  "totalRelacoes": 53075
 }

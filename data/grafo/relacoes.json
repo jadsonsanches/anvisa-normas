@@ -138649,6 +138649,42 @@
       "arquivo": "data/normas/portaria/2026/portaria-1325.md"
     },
     {
+      "id": "PORTARIA 1328/2026",
+      "tipo": "PORTARIA",
+      "numero": "1328",
+      "ano": "2026",
+      "data_ato": "30/11/2026",
+      "data_promulgacao": "30/11/2026",
+      "data_publicacao_dou": "01/12/2026",
+      "situacao": "vigente",
+      "ementa": "Designa, servidor da Agência Nacional de Vigilância Sanitária - Anvisa, para exercer o encargo de substituto de Assessor-Chefe, da Assessoria de Melhoria da Qualidade Regulatória, do Gabinete do Diretor-Presidente.",
+      "arquivo": "data/normas/portaria/2026/portaria-1328.md"
+    },
+    {
+      "id": "PORTARIA 1329/2026",
+      "tipo": "PORTARIA",
+      "numero": "1329",
+      "ano": "2026",
+      "data_ato": "30/11/2026",
+      "data_promulgacao": "30/11/2026",
+      "data_publicacao_dou": "01/12/2026",
+      "situacao": "vigente",
+      "ementa": "Exonera servidor da Agência Nacional de Vigilância Sanitária - Anvisa, do cargo de Assessor, da Gerência de Controle Sanitário de Produtos em PAF, da Gerência-Geral de Vigilância Sanitária de Portos, Aeroportos, Fronteiras e Recintos Alfandegados.",
+      "arquivo": "data/normas/portaria/2026/portaria-1329.md"
+    },
+    {
+      "id": "PORTARIA 1330/2026",
+      "tipo": "PORTARIA",
+      "numero": "1330",
+      "ano": "2026",
+      "data_ato": "30/11/2026",
+      "data_promulgacao": "30/11/2026",
+      "data_publicacao_dou": "01/12/2026",
+      "situacao": "vigente",
+      "ementa": "Nomeia servidor da Agência Nacional de Vigilância Sanitária - Anvisa, para ocupar o cargo de Assistente, da Secretaria Geral da Diretoria Colegiada.",
+      "arquivo": "data/normas/portaria/2026/portaria-1330.md"
+    },
+    {
       "id": "PORTARIA 1331/2026",
       "tipo": "PORTARIA",
       "numero": "1331",
@@ -139067,6 +139103,30 @@
       "situacao": "vigente",
       "ementa": "Concede aposentadoria voluntária a servidor da Agência Nacional de Vigilância Sanitária - Anvisa, nos termos da legislação vigente, conforme especificado nesta Portaria.",
       "arquivo": "data/normas/portaria/2026/portaria-604.md"
+    },
+    {
+      "id": "PORTARIA 652/2026",
+      "tipo": "PORTARIA",
+      "numero": "652",
+      "ano": "2026",
+      "data_ato": "26/11/2026",
+      "data_promulgacao": "26/11/2026",
+      "data_publicacao_dou": "01/12/2026",
+      "situacao": "vigente",
+      "ementa": "Revisa o ato de concessão de aposentadoria voluntária a servidor da Agência Nacional de Vigilância Sanitária - Anvisa, nos termos da legislação vigente, conforme especificado nesta Portaria.",
+      "arquivo": "data/normas/portaria/2026/portaria-652.md"
+    },
+    {
+      "id": "PORTARIA 653/2026",
+      "tipo": "PORTARIA",
+      "numero": "653",
+      "ano": "2026",
+      "data_ato": "26/11/2026",
+      "data_promulgacao": "26/11/2026",
+      "data_publicacao_dou": "01/12/2026",
+      "situacao": "vigente",
+      "ementa": "Concede aposentadoria voluntária a servidor da Agência Nacional de Vigilância Sanitária - Anvisa, nos termos da legislação vigente, conforme especificado nesta Portaria.",
+      "arquivo": "data/normas/portaria/2026/portaria-653.md"
     },
     {
       "id": "PORTARIA 715/2026",
@@ -433857,6 +433917,42 @@
       "arquivo": "data/normas/re/2026/re-4712.md"
     },
     {
+      "id": "RE 4713/2026",
+      "tipo": "RE",
+      "numero": "4713",
+      "ano": "2026",
+      "data_ato": "30/11/2026",
+      "data_promulgacao": "30/11/2026",
+      "data_publicacao_dou": "01/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere o pedido de Alteração de Autorização de Funcionamento de Empresas nos setores de saneantes, produtos para saúde, medicamentos, insumos farmacêuticos, cosméticos e farmácias e drogarias, conforme os motivos especificados no anexo desta Resolução.",
+      "arquivo": "data/normas/re/2026/re-4713.md"
+    },
+    {
+      "id": "RE 4714/2026",
+      "tipo": "RE",
+      "numero": "4714",
+      "ano": "2026",
+      "data_ato": "30/11/2026",
+      "data_promulgacao": "30/11/2026",
+      "data_publicacao_dou": "01/12/2026",
+      "situacao": "vigente",
+      "ementa": "Indefere o pedido de Alteração de Autorização de Funcionamento de Empresas nos setores de saneantes, produtos para saúde, medicamentos, insumos farmacêuticos, cosméticos e farmácias e drogarias, conforme os motivos especificados no anexo desta Resolução.",
+      "arquivo": "data/normas/re/2026/re-4714.md"
+    },
+    {
+      "id": "RE 4715/2026",
+      "tipo": "RE",
+      "numero": "4715",
+      "ano": "2026",
+      "data_ato": "30/11/2026",
+      "data_promulgacao": "30/11/2026",
+      "data_publicacao_dou": "01/12/2026",
+      "situacao": "vigente",
+      "ementa": "Cancela a Autorização de Funcionamento a empresas dos setores de comércio de alimentos, cosméticos, perfumes, produtos de higiene e saúde, e dispensação de medicamentos, conforme especificações no anexo desta Resolução.",
+      "arquivo": "data/normas/re/2026/re-4715.md"
+    },
+    {
       "id": "RE 4716/2026",
       "tipo": "RE",
       "numero": "4716",
@@ -444335,6 +444431,18 @@
       "situacao": "vigente",
       "ementa": "Abertura de Processo Administrativo de Regulação para revogar a Resolução da Diretoria Colegiada - RDC nº 184, de 17 de outubro de 2017, que dispõe sobre o procedimento simplificado para a avaliação toxicológica para o registro e alterações pós-registro de produtos técnicos, pré-misturas, agrotóxicos, afins e preservativos de madeira, e dá outras providências.",
       "arquivo": "data/normas/tap/2026/tap-62.md"
+    },
+    {
+      "id": "TAP 64/2026",
+      "tipo": "TAP",
+      "numero": "64",
+      "ano": "2026",
+      "data_ato": "02/12/2026",
+      "data_promulgacao": "02/12/2026",
+      "data_publicacao_dou": "02/12/2026",
+      "situacao": "vigente",
+      "ementa": "Abertura de Processo Administrativo de Regulação para estabelecer, nos termos da Resolução da Diretoria Colegiada-RDC nº 945, de 29 de novembro de 2024, a lista de Autoridades Reguladoras Estrangeiras Equivalentes (AREE) e detalhar os critérios para a aplicação do procedimento otimizado de análise por reliance e por avaliação de risco de petições de Dossiê de Desenvolvimento Clínico de Medicamento (DDCM), Dossiê Específico do Ensaio Clínico (DEEC), modificações substanciais ao produto sob investigação e emendas substanciais ao protocolo clínico.",
+      "arquivo": "data/normas/tap/2026/tap-64.md"
     },
     {
       "id": "TAP 9/2026",
@@ -715278,6 +715386,16 @@
     {
       "source": "TAP 62/2026",
       "target": "RDC 1047/2026",
+      "relacao": "cita"
+    },
+    {
+      "source": "TAP 64/2026",
+      "target": "DEP 143/2026",
+      "relacao": "cita"
+    },
+    {
+      "source": "TAP 64/2026",
+      "target": "IN 480/2026",
       "relacao": "cita"
     },
     {
