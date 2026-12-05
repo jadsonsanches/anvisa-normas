@@ -5,6 +5,15 @@ on:
     # Executa a cada 6 horas (00:00, 06:00, 12:00, 18:00 UTC)
     - cron: '0 */6 * * *'
   workflow_dispatch: # Permite disparar manualmente pelo painel do GitHub
+    inputs:
+      data:
+        description: 'Data específica (DD/MM/AAAA) — deixe vazio para hoje'
+        required: false
+        type: string
+      data_fim:
+        description: 'Data final opcional para período (DD/MM/AAAA)'
+        required: false
+        type: string
 
 jobs:
   atualizar-acervo:
@@ -30,7 +39,10 @@ jobs:
         run: npm ci
 
       - name: Executar Pipeline de Coleta e Grafo
-        run: node scripts/pipeline.js
+        env:
+          INPUT_DATA: ${{ inputs.data }}
+          INPUT_DATA_FIM: ${{ inputs.data_fim }}
+        run: node scripts/pipeline.js $([ -n "$INPUT_DATA" ] && [ -n "$INPUT_DATA_FIM" ] && echo "--periodo $INPUT_DATA $INPUT_DATA_FIM" || ([ -n "$INPUT_DATA" ] && echo "--data $INPUT_DATA"))
 
       - name: Commitar e Publicar Alterações
         run: |
