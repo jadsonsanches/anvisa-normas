@@ -4,17 +4,24 @@ const { exportarBancos } = require('./exportar-bancos');
 const { execSync } = require('child_process');
 const path = require('path');
 
+const JANELA_DIAS_PADRAO = 7;
+
 function formatarDataBrasil(date = new Date()) {
-  const dia = String(date.getDate()).padStart(2, '0');
-  const mes = String(date.getMonth() + 1).padStart(2, '0');
-  const ano = date.getFullYear();
-  return `${dia}/${mes}/${ano}`;
+  const partes = new Intl.DateTimeFormat('pt-BR', {
+    timeZone: 'America/Sao_Paulo',
+    day: '2-digit',
+    month: '2-digit',
+    year: 'numeric'
+  }).formatToParts(date);
+  const get = (type) => partes.find(p => p.type === type)?.value || '';
+  return `${get('day')}/${get('month')}/${get('year')}`;
 }
 
 async function executarPipeline() {
   const args = process.argv.slice(2);
-  const dataHoje = formatarDataBrasil();
-  const anoAtual = new Date().getFullYear();
+  const agora = new Date();
+  const dataHoje = formatarDataBrasil(agora);
+  const anoAtual = parseInt(dataHoje.split('/')[2], 10);
   const force = args.includes('--force');
 
   console.log('==================================================');
@@ -53,9 +60,10 @@ async function executarPipeline() {
     const dataAlvo = args[idx + 1] || dataHoje;
     await coletarPorData(dataAlvo, force);
   } else {
-    // Modo padrão diário: consulta a data de hoje
-    console.log(`Modo Diário: Verificando atos publicados na data de hoje (${dataHoje})...`);
-    await coletarPorData(dataHoje, force);
+    // Modo padrão diário: janela deslizante de 7 dias no fuso de Brasília
+    const dataInicioJanela = formatarDataBrasil(new Date(agora.getTime() - (JANELA_DIAS_PADRAO - 1) * 86400000));
+    console.log(`Modo Diário (janela de ${JANELA_DIAS_PADRAO} dias): Verificando atos de ${dataInicioJanela} a ${dataHoje}...`);
+    await coletarPorPeriodo(dataInicioJanela, dataHoje, force);
   }
 
   console.log('\n--- 1. Atualizando Grafo de Relações e Estatísticas ---');
