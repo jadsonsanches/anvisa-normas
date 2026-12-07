@@ -1,10 +1,10 @@
 {
-  "totalNormas": 36291,
-  "vigentes": 35897,
+  "totalNormas": 36351,
+  "vigentes": 35957,
   "revogadas": 394,
   "porTipo": {
     "AAP": 1,
-    "ACM": 71,
+    "ACM": 72,
     "AFA": 2259,
     "AGD": 2,
     "AIR": 2,
@@ -70,12 +70,12 @@
     "PEN": 28,
     "PIM": 1,
     "PLA": 3,
-    "PORTARIA": 2229,
+    "PORTARIA": 2230,
     "PRD": 1,
     "PRF": 2,
     "PRG": 71,
     "RDC": 449,
-    "RE": 24324,
+    "RE": 24382,
     "REC": 1,
     "REQ": 1,
     "RLT": 13,
@@ -88,5 +88,5 @@
     "VAC": 48,
     "VTO": 751
   },
-  "totalRelacoes": 53079
+  "totalRelacoes": 53092
 }

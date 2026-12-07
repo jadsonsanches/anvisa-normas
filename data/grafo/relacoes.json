@@ -1269,6 +1269,18 @@
       "ementa": "Norma citada oficialmente no acervo. Texto integral e metadados serão integrados em coletas complementares do ano 2020."
     },
     {
+      "id": "ACM 9/2026",
+      "tipo": "ACM",
+      "numero": "9",
+      "ano": "2026",
+      "data_ato": "30/11/2026",
+      "data_promulgacao": "30/11/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Torna público o presente Edital de Chamamento, para receber contribuições dos entes que integram o Sistema Nacional de Vigilância Sanitária, com a finalidade de subsidiar a revisão das normas de tecnovigilância aplicáveis aos detentores de registro ou de notificação de dispositivos médicos no Brasil.",
+      "arquivo": "data/normas/acm/2026/acm-9.md"
+    },
+    {
       "id": "AFA 889/2021",
       "tipo": "AFA",
       "numero": "889",
@@ -138883,6 +138895,18 @@
       "data_promulgacao": "09/07/2026",
       "data_publicacao_dou": "13/07/2026",
       "arquivo": "data/normas/portaria/2026/portaria-817.md"
+    },
+    {
+      "id": "PORTARIA 23/2026",
+      "tipo": "PORTARIA",
+      "numero": "23",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Reconduz a Comissão de Processo Administrativo de Responsabilização - PAR, instaurada pela Portaria nº 14, de 09 de junho de 2026.",
+      "arquivo": "data/normas/portaria/2026/portaria-23.md"
     },
     {
       "id": "PORTARIA 455/2026",
@@ -316178,10 +316202,10 @@
       "numero": "4742",
       "ano": "2026",
       "situacao": "vigente",
-      "ementa": "",
-      "data_ato": "19/12/2024",
-      "data_promulgacao": "19/12/2024",
-      "data_publicacao_dou": "03/11/2026",
+      "ementa": "Adota as medidas cautelares estabelecidas no anexo, conforme especificado pela Agência Nacional de Vigilância Sanitária.",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "07/12/2026",
       "arquivo": "data/normas/re/2026/re-4742.md"
     },
     {
@@ -434181,6 +434205,30 @@
       "arquivo": "data/normas/re/2026/re-473.md"
     },
     {
+      "id": "RE 4730/2026",
+      "tipo": "RE",
+      "numero": "4730",
+      "ano": "2026",
+      "data_ato": "02/12/2026",
+      "data_promulgacao": "02/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Adota as medidas preventivas estabelecidas no anexo, conforme especificado pela Agência Nacional de Vigilância Sanitária.",
+      "arquivo": "data/normas/re/2026/re-4730.md"
+    },
+    {
+      "id": "RE 4731/2026",
+      "tipo": "RE",
+      "numero": "4731",
+      "ano": "2026",
+      "data_ato": "02/12/2026",
+      "data_promulgacao": "02/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Adota as medidas preventivas estabelecidas no anexo, conforme especificado pela Agência Nacional de Vigilância Sanitária.",
+      "arquivo": "data/normas/re/2026/re-4731.md"
+    },
+    {
       "id": "RE 4732/2026",
       "tipo": "RE",
       "numero": "4732",
@@ -434193,6 +434241,90 @@
       "arquivo": "data/normas/re/2026/re-4732.md"
     },
     {
+      "id": "RE 4733/2026",
+      "tipo": "RE",
+      "numero": "4733",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere as petições relacionadas à Gerência-Geral de Alimentos, conforme relação anexa.",
+      "arquivo": "data/normas/re/2026/re-4733.md"
+    },
+    {
+      "id": "RE 4734/2026",
+      "tipo": "RE",
+      "numero": "4734",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Declara o cancelamento das notificações relacionadas à Gerência-Geral de Alimentos, conforme relação anexa.",
+      "arquivo": "data/normas/re/2026/re-4734.md"
+    },
+    {
+      "id": "RE 4735/2026",
+      "tipo": "RE",
+      "numero": "4735",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere petições relacionadas à Gerência-Geral de Medicamentos, conforme anexo.",
+      "arquivo": "data/normas/re/2026/re-4735.md"
+    },
+    {
+      "id": "RE 4736/2026",
+      "tipo": "RE",
+      "numero": "4736",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Cancela o registro sanitário de medicamentos ou de apresentações, conforme anexo. Nota: Essa Resolução entra em vigor 90 (noventa) dias a partir da data de sua publicação.",
+      "arquivo": "data/normas/re/2026/re-4736.md"
+    },
+    {
+      "id": "RE 4737/2026",
+      "tipo": "RE",
+      "numero": "4737",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere petições relacionadas à Gerência-Geral de Medicamentos, conforme anexo. Nota: Essa Resolução entra em vigor 90 (noventa) dias a partir da data de sua publicação.",
+      "arquivo": "data/normas/re/2026/re-4737.md"
+    },
+    {
+      "id": "RE 4738/2026",
+      "tipo": "RE",
+      "numero": "4738",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Cancela, em razão da caducidade, a Autorização Sanitária do produto de Cannabis relacionado ao processo constante do Anexo.",
+      "arquivo": "data/normas/re/2026/re-4738.md"
+    },
+    {
+      "id": "RE 4739/2026",
+      "tipo": "RE",
+      "numero": "4739",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Publica a desistência a pedido dos expedientes relacionadas à Gerência- Geral de Medicamentos, sob o nº. de expedientes constantes do anexo.",
+      "arquivo": "data/normas/re/2026/re-4739.md"
+    },
+    {
       "id": "RE 474/2026",
       "tipo": "RE",
       "numero": "474",
@@ -434203,6 +434335,30 @@
       "situacao": "vigente",
       "ementa": "Adota as medidas preventivas estabelecidas no anexo, conforme especificado pela Agência Nacional de Vigilância Sanitária.",
       "arquivo": "data/normas/re/2026/re-474.md"
+    },
+    {
+      "id": "RE 4740/2026",
+      "tipo": "RE",
+      "numero": "4740",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Publica a aprovação condicional das petições secundárias de medicamentos similares, genéricos e novos, sob os números de expediente constantes no anexo.",
+      "arquivo": "data/normas/re/2026/re-4740.md"
+    },
+    {
+      "id": "RE 4741/2026",
+      "tipo": "RE",
+      "numero": "4741",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Cancela o registro sanitário de medicamentos e insumos farmacêuticos, ou de apresentações, conforme anexo.",
+      "arquivo": "data/normas/re/2026/re-4741.md"
     },
     {
       "id": "RE 4743/2026",
@@ -434241,6 +434397,54 @@
       "arquivo": "data/normas/re/2026/re-4745.md"
     },
     {
+      "id": "RE 4746/2026",
+      "tipo": "RE",
+      "numero": "4746",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Cancela as Autorizações de Funcionamento e as Autorizações Especiais constantes no anexo desta Resolução, por motivo de as empresas constarem com CNPJs baixados na Receita Federal do Brasil.",
+      "arquivo": "data/normas/re/2026/re-4746.md"
+    },
+    {
+      "id": "RE 4747/2026",
+      "tipo": "RE",
+      "numero": "4747",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Indefere os registros e as petições dos produtos saneantes, conforme relação anexa.",
+      "arquivo": "data/normas/re/2026/re-4747.md"
+    },
+    {
+      "id": "RE 4748/2026",
+      "tipo": "RE",
+      "numero": "4748",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere as petições de Cancelamento de Notificação de Produto Saneante de Risco 1 (um) por ato de ofício, conforme relação anexa.",
+      "arquivo": "data/normas/re/2026/re-4748.md"
+    },
+    {
+      "id": "RE 4749/2026",
+      "tipo": "RE",
+      "numero": "4749",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere as petições de transferência de titularidade e, por consequente, cancelar o registro dos produtos saneantes de risco 2 (dois), conforme relação anexa.",
+      "arquivo": "data/normas/re/2026/re-4749.md"
+    },
+    {
       "id": "RE 475/2026",
       "tipo": "RE",
       "numero": "475",
@@ -434251,6 +434455,114 @@
       "situacao": "vigente",
       "ementa": "Adota as medidas preventivas estabelecidas no anexo, conforme especificado pela Agência Nacional de Vigilância Sanitária.",
       "arquivo": "data/normas/re/2026/re-475.md"
+    },
+    {
+      "id": "RE 4750/2026",
+      "tipo": "RE",
+      "numero": "4750",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere os registros e as petições dos produtos saneantes, conforme relação anexa.",
+      "arquivo": "data/normas/re/2026/re-4750.md"
+    },
+    {
+      "id": "RE 4752/2026",
+      "tipo": "RE",
+      "numero": "4752",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere os registros e as petições dos produtos de higiene pessoal, cosméticos e perfumes, conforme relação anexa.",
+      "arquivo": "data/normas/re/2026/re-4752.md"
+    },
+    {
+      "id": "RE 4753/2026",
+      "tipo": "RE",
+      "numero": "4753",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Indefere os registros e as petições dos produtos de higiene pessoal, cosméticos e perfumes, conforme relação anexa.",
+      "arquivo": "data/normas/re/2026/re-4753.md"
+    },
+    {
+      "id": "RE 4754/2026",
+      "tipo": "RE",
+      "numero": "4754",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Cancela os processos dos produtos de higiene pessoal, cosméticos e perfumes, conforme relação anexa.",
+      "arquivo": "data/normas/re/2026/re-4754.md"
+    },
+    {
+      "id": "RE 4755/2026",
+      "tipo": "RE",
+      "numero": "4755",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere as petições de Transferência de titularidade e por consequente, cancelar o Registro dos produtos de higiene pessoal, perfumes e cosméticos, conforme relação anexa. Nota: Essa Resolução entra em vigor no prazo de 90 (noventa) dias, após a sua publicação.",
+      "arquivo": "data/normas/re/2026/re-4755.md"
+    },
+    {
+      "id": "RE 4756/2026",
+      "tipo": "RE",
+      "numero": "4756",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere petições relacionadas à Gerência-Geral de Tecnologia de Produtos para Saúde, conforme anexo.",
+      "arquivo": "data/normas/re/2026/re-4756.md"
+    },
+    {
+      "id": "RE 4757/2026",
+      "tipo": "RE",
+      "numero": "4757",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Anui as petições relacionadas à Gerência-Geral de Tecnologia de Produtos para Saúde, conforme anexo.",
+      "arquivo": "data/normas/re/2026/re-4757.md"
+    },
+    {
+      "id": "RE 4758/2026",
+      "tipo": "RE",
+      "numero": "4758",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere as petições relacionadas à Gerência-Geral de Tecnologia de Produtos para Saúde, conforme anexo.",
+      "arquivo": "data/normas/re/2026/re-4758.md"
+    },
+    {
+      "id": "RE 4759/2026",
+      "tipo": "RE",
+      "numero": "4759",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere as petições de alteração de implementação imediata relacionadas à Gerência-Geral de Tecnologia de Produtos para Saúde, conforme anexo.",
+      "arquivo": "data/normas/re/2026/re-4759.md"
     },
     {
       "id": "RE 476/2026",
@@ -434265,6 +434577,126 @@
       "arquivo": "data/normas/re/2026/re-476.md"
     },
     {
+      "id": "RE 4760/2026",
+      "tipo": "RE",
+      "numero": "4760",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere as petições relacionadas à Gerência-Geral de Tecnologia de Produtos para Saúde, conforme anexo.",
+      "arquivo": "data/normas/re/2026/re-4760.md"
+    },
+    {
+      "id": "RE 4761/2026",
+      "tipo": "RE",
+      "numero": "4761",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere as petições relacionadas à Gerência-Geral de Tecnologia de Produtos para Saúde, conforme anexo.",
+      "arquivo": "data/normas/re/2026/re-4761.md"
+    },
+    {
+      "id": "RE 4762/2026",
+      "tipo": "RE",
+      "numero": "4762",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Indefere as petições relacionadas à Gerência-Geral de Tecnologia de Produtos para Saúde, conforme anexo.",
+      "arquivo": "data/normas/re/2026/re-4762.md"
+    },
+    {
+      "id": "RE 4763/2026",
+      "tipo": "RE",
+      "numero": "4763",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere as petições relativas a produtos fumígenos derivados do tabaco, conforme anexo.",
+      "arquivo": "data/normas/re/2026/re-4763.md"
+    },
+    {
+      "id": "RE 4764/2026",
+      "tipo": "RE",
+      "numero": "4764",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere as petições relativas a produtos fumígenos derivados do tabaco, conforme anexo.",
+      "arquivo": "data/normas/re/2026/re-4764.md"
+    },
+    {
+      "id": "RE 4765/2026",
+      "tipo": "RE",
+      "numero": "4765",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere a petição relativa a produto fumígeno derivado do tabaco, conforme anexo.",
+      "arquivo": "data/normas/re/2026/re-4765.md"
+    },
+    {
+      "id": "RE 4766/2026",
+      "tipo": "RE",
+      "numero": "4766",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere as petições relativas a produtos fumígenos derivados do tabaco, conforme anexo.",
+      "arquivo": "data/normas/re/2026/re-4766.md"
+    },
+    {
+      "id": "RE 4767/2026",
+      "tipo": "RE",
+      "numero": "4767",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere a petição relativa a produto fumígeno derivado do tabaco, conforme anexo.",
+      "arquivo": "data/normas/re/2026/re-4767.md"
+    },
+    {
+      "id": "RE 4768/2026",
+      "tipo": "RE",
+      "numero": "4768",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Aprova a avaliação toxicológica preliminar para fins de Registro Especial Temporário (RET).",
+      "arquivo": "data/normas/re/2026/re-4768.md"
+    },
+    {
+      "id": "RE 4769/2026",
+      "tipo": "RE",
+      "numero": "4769",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Aprova os atos de avaliação toxicológica para fins de registro de produtos agrotóxicos, componentes e afins, identificados no anexo, com o respectivo resultado da análise.",
+      "arquivo": "data/normas/re/2026/re-4769.md"
+    },
+    {
       "id": "RE 477/2026",
       "tipo": "RE",
       "numero": "477",
@@ -434275,6 +434707,126 @@
       "situacao": "vigente",
       "ementa": "Aprova a avaliação toxicológica preliminar para fins de Registro Especial Temporário (RET), conforme anexo.",
       "arquivo": "data/normas/re/2026/re-477.md"
+    },
+    {
+      "id": "RE 4770/2026",
+      "tipo": "RE",
+      "numero": "4770",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Aprova os atos de avaliação toxicológica de produtos agrotóxicos, componentes e afins, identificados no anexo, com o respectivo resultado da análise.",
+      "arquivo": "data/normas/re/2026/re-4770.md"
+    },
+    {
+      "id": "RE 4771/2026",
+      "tipo": "RE",
+      "numero": "4771",
+      "ano": "2026",
+      "data_ato": "03/12/2026",
+      "data_promulgacao": "03/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Aprova os atos de avaliação toxicológica de produtos agrotóxicos, componentes e afins, identificados no anexo, com o respectivo resultado da análise.",
+      "arquivo": "data/normas/re/2026/re-4771.md"
+    },
+    {
+      "id": "RE 4772/2026",
+      "tipo": "RE",
+      "numero": "4772",
+      "ano": "2026",
+      "data_ato": "04/12/2026",
+      "data_promulgacao": "04/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere petições relacionadas à Gerência-Geral de Produtos Biológicos, Radiofármacos, Sangue, Tecidos, Células, Órgãos e Produtos de Terapias Avançadas, conforme anexo.",
+      "arquivo": "data/normas/re/2026/re-4772.md"
+    },
+    {
+      "id": "RE 4773/2026",
+      "tipo": "RE",
+      "numero": "4773",
+      "ano": "2026",
+      "data_ato": "04/12/2026",
+      "data_promulgacao": "04/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Indefere petições relacionadas à Gerência-Geral de Produtos Biológicos, Radiofármacos, Sangue, Tecidos, Células, Órgãos e Produtos de Terapias Avançadas, conforme anexo.",
+      "arquivo": "data/normas/re/2026/re-4773.md"
+    },
+    {
+      "id": "RE 4774/2026",
+      "tipo": "RE",
+      "numero": "4774",
+      "ano": "2026",
+      "data_ato": "04/12/2026",
+      "data_promulgacao": "04/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Indefere os Pedidos de Certificação de Boas Práticas de Fabricação de Insumos Farmacêuticos das empresas constantes no anexo.",
+      "arquivo": "data/normas/re/2026/re-4774.md"
+    },
+    {
+      "id": "RE 4775/2026",
+      "tipo": "RE",
+      "numero": "4775",
+      "ano": "2026",
+      "data_ato": "04/12/2026",
+      "data_promulgacao": "04/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Renova a Certificação de Boas Práticas de Fabricação de Insumos Farmacêuticos Ativos das empresas constantes no anexo.",
+      "arquivo": "data/normas/re/2026/re-4775.md"
+    },
+    {
+      "id": "RE 4776/2026",
+      "tipo": "RE",
+      "numero": "4776",
+      "ano": "2026",
+      "data_ato": "04/12/2026",
+      "data_promulgacao": "04/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Renova a Certificação de Boas Práticas de Fabricação de Insumos Farmacêuticos Ativos das empresas constantes no anexo.",
+      "arquivo": "data/normas/re/2026/re-4776.md"
+    },
+    {
+      "id": "RE 4777/2026",
+      "tipo": "RE",
+      "numero": "4777",
+      "ano": "2026",
+      "data_ato": "04/12/2026",
+      "data_promulgacao": "04/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Concede às empresas constantes no anexo, a Certificação de Boas Práticas de Fabricação de Insumos Farmacêuticos Ativos.",
+      "arquivo": "data/normas/re/2026/re-4777.md"
+    },
+    {
+      "id": "RE 4778/2026",
+      "tipo": "RE",
+      "numero": "4778",
+      "ano": "2026",
+      "data_ato": "04/12/2026",
+      "data_promulgacao": "04/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Inclui insumos farmacêuticos ativos nas certificações das empresas relacionadas.",
+      "arquivo": "data/normas/re/2026/re-4778.md"
+    },
+    {
+      "id": "RE 4779/2026",
+      "tipo": "RE",
+      "numero": "4779",
+      "ano": "2026",
+      "data_ato": "04/12/2026",
+      "data_promulgacao": "04/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere petições relacionadas à Gerência-Geral de Medicamentos, conforme anexo.",
+      "arquivo": "data/normas/re/2026/re-4779.md"
     },
     {
       "id": "RE 478/2026",
@@ -434289,6 +434841,126 @@
       "arquivo": "data/normas/re/2026/re-478.md"
     },
     {
+      "id": "RE 4780/2026",
+      "tipo": "RE",
+      "numero": "4780",
+      "ano": "2026",
+      "data_ato": "04/12/2026",
+      "data_promulgacao": "04/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Indefere petições relacionadas à Gerência-Geral de Medicamentos, conforme anexo.",
+      "arquivo": "data/normas/re/2026/re-4780.md"
+    },
+    {
+      "id": "RE 4781/2026",
+      "tipo": "RE",
+      "numero": "4781",
+      "ano": "2026",
+      "data_ato": "04/12/2026",
+      "data_promulgacao": "04/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Habilita na Rede Brasileira de Laboratórios Analíticos em Saúde (REBLAS), os laboratórios constantes no anexo.",
+      "arquivo": "data/normas/re/2026/re-4781.md"
+    },
+    {
+      "id": "RE 4782/2026",
+      "tipo": "RE",
+      "numero": "4782",
+      "ano": "2026",
+      "data_ato": "04/12/2026",
+      "data_promulgacao": "04/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Indefere o pedido de habilitação na Rede Brasileira de Laboratórios Analíticos em Saúde (REBLAS), dos laboratórios constantes no anexo.",
+      "arquivo": "data/normas/re/2026/re-4782.md"
+    },
+    {
+      "id": "RE 4783/2026",
+      "tipo": "RE",
+      "numero": "4783",
+      "ano": "2026",
+      "data_ato": "04/12/2026",
+      "data_promulgacao": "04/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere o pedido de Alteração de Autorização de Funcionamento de Empresas nos setores de saneantes, produtos para saúde, medicamentos, insumos farmacêuticos, cosméticos e farmácias e drogarias, conforme os motivos especificados no anexo desta Resolução.",
+      "arquivo": "data/normas/re/2026/re-4783.md"
+    },
+    {
+      "id": "RE 4784/2026",
+      "tipo": "RE",
+      "numero": "4784",
+      "ano": "2026",
+      "data_ato": "04/12/2026",
+      "data_promulgacao": "04/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Cancela a Autorização de Funcionamento a empresas dos setores de comércio de alimentos, cosméticos, perfumes, produtos de higiene e saúde, e dispensação de medicamentos, conforme especificações no anexo desta Resolução.",
+      "arquivo": "data/normas/re/2026/re-4784.md"
+    },
+    {
+      "id": "RE 4785/2026",
+      "tipo": "RE",
+      "numero": "4785",
+      "ano": "2026",
+      "data_ato": "04/12/2026",
+      "data_promulgacao": "04/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Renova a Certificação de Boas Práticas de Fabricação de Medicamentos das empresas constantes no anexo.",
+      "arquivo": "data/normas/re/2026/re-4785.md"
+    },
+    {
+      "id": "RE 4786/2026",
+      "tipo": "RE",
+      "numero": "4786",
+      "ano": "2026",
+      "data_ato": "04/12/2026",
+      "data_promulgacao": "04/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Concede às Empresas constantes no anexo, a Certificação de Boas Práticas de Fabricação de Medicamentos.",
+      "arquivo": "data/normas/re/2026/re-4786.md"
+    },
+    {
+      "id": "RE 4787/2026",
+      "tipo": "RE",
+      "numero": "4787",
+      "ano": "2026",
+      "data_ato": "04/12/2026",
+      "data_promulgacao": "04/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Renova automaticamente a Certificação de Boas Práticas de Fabricação de Produtos para Saúde, das empresas constantes no anexo.",
+      "arquivo": "data/normas/re/2026/re-4787.md"
+    },
+    {
+      "id": "RE 4788/2026",
+      "tipo": "RE",
+      "numero": "4788",
+      "ano": "2026",
+      "data_ato": "04/12/2026",
+      "data_promulgacao": "04/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Cancela a Certificação de Boas Práticas de Fabricação da empresa Procell Indústria Comércio Importação e Exportação de Biomateriais e Produtos Biotecnológicos Ltda., publicada pela Resolução - RE n° 1.992, de 14 de maio de 2026.",
+      "arquivo": "data/normas/re/2026/re-4788.md"
+    },
+    {
+      "id": "RE 4789/2026",
+      "tipo": "RE",
+      "numero": "4789",
+      "ano": "2026",
+      "data_ato": "04/12/2026",
+      "data_promulgacao": "04/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Concede a Certificação de Boas Práticas de Distribuição e/ou Armazenagem de Produtos para Saúde às empresas constantes no anexo.",
+      "arquivo": "data/normas/re/2026/re-4789.md"
+    },
+    {
       "id": "RE 479/2026",
       "tipo": "RE",
       "numero": "479",
@@ -434299,6 +434971,54 @@
       "situacao": "vigente",
       "ementa": "Aprova os atos de avaliação toxicológica para fins de registro de produtos agrotóxicos, componentes e afins, identificados no anexo, com o respectivo resultado da análise.",
       "arquivo": "data/normas/re/2026/re-479.md"
+    },
+    {
+      "id": "RE 4790/2026",
+      "tipo": "RE",
+      "numero": "4790",
+      "ano": "2026",
+      "data_ato": "04/12/2026",
+      "data_promulgacao": "04/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Indefere o Pedido de Certificação de Boas Práticas de Fabricação de Produtos para Saúde das empresas constantes no anexo.",
+      "arquivo": "data/normas/re/2026/re-4790.md"
+    },
+    {
+      "id": "RE 4791/2026",
+      "tipo": "RE",
+      "numero": "4791",
+      "ano": "2026",
+      "data_ato": "04/12/2026",
+      "data_promulgacao": "04/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Renova às empresas constantes no anexo a Certificação de Boas Práticas de Fabricação de Produtos para Saúde.",
+      "arquivo": "data/normas/re/2026/re-4791.md"
+    },
+    {
+      "id": "RE 4792/2026",
+      "tipo": "RE",
+      "numero": "4792",
+      "ano": "2026",
+      "data_ato": "04/12/2026",
+      "data_promulgacao": "04/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Revoga a Resolução - RE nº 4.150, de 21 de outubro de 2026.",
+      "arquivo": "data/normas/re/2026/re-4792.md"
+    },
+    {
+      "id": "RE 4793/2026",
+      "tipo": "RE",
+      "numero": "4793",
+      "ano": "2026",
+      "data_ato": "04/12/2026",
+      "data_promulgacao": "04/12/2026",
+      "data_publicacao_dou": "07/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere petições relacionadas à Gerência-Geral de Medicamentos, conforme anexo.",
+      "arquivo": "data/normas/re/2026/re-4793.md"
     },
     {
       "id": "RE 48/2026",
@@ -519054,6 +519774,16 @@
     {
       "source": "PORTARIA 220/2026",
       "target": "PORTARIA 1638/2024",
+      "relacao": "cita"
+    },
+    {
+      "source": "PORTARIA 23/2026",
+      "target": "RDC 585/2021",
+      "relacao": "cita"
+    },
+    {
+      "source": "PORTARIA 23/2026",
+      "target": "PORTARIA 14/2026",
       "relacao": "cita"
     },
     {
@@ -705542,6 +706272,16 @@
       "relacao": "cita"
     },
     {
+      "source": "RE 4736/2026",
+      "target": "RDC 585/2021",
+      "relacao": "cita"
+    },
+    {
+      "source": "RE 4737/2026",
+      "target": "RDC 585/2021",
+      "relacao": "cita"
+    },
+    {
       "source": "RE 474/2026",
       "target": "LEI 9782/1999",
       "relacao": "baseada_em"
@@ -705567,11 +706307,6 @@
       "relacao": "cita"
     },
     {
-      "source": "RE 4742/2026",
-      "target": "RE 4742/2024",
-      "relacao": "cita"
-    },
-    {
       "source": "RE 475/2026",
       "target": "LEI 9782/1999",
       "relacao": "baseada_em"
@@ -705592,6 +706327,11 @@
       "relacao": "cita"
     },
     {
+      "source": "RE 4755/2026",
+      "target": "RDC 585/2021",
+      "relacao": "cita"
+    },
+    {
       "source": "RE 476/2026",
       "target": "LEI 9784/1999",
       "relacao": "baseada_em"
@@ -705607,13 +706347,58 @@
       "relacao": "cita"
     },
     {
+      "source": "RE 4778/2026",
+      "target": "RDC 585/2021",
+      "relacao": "cita"
+    },
+    {
+      "source": "RE 4778/2026",
+      "target": "RDC 497/2021",
+      "relacao": "cita"
+    },
+    {
+      "source": "RE 4778/2026",
+      "target": "RE 1675/2025",
+      "relacao": "cita"
+    },
+    {
+      "source": "RE 4778/2026",
+      "target": "RE 2843/2026",
+      "relacao": "cita"
+    },
+    {
+      "source": "RE 4778/2026",
+      "target": "RE 3609/2026",
+      "relacao": "cita"
+    },
+    {
       "source": "RE 478/2026",
       "target": "RDC 585/2021",
       "relacao": "cita"
     },
     {
+      "source": "RE 4788/2026",
+      "target": "RDC 585/2021",
+      "relacao": "cita"
+    },
+    {
+      "source": "RE 4788/2026",
+      "target": "RE 1992/2026",
+      "relacao": "cita"
+    },
+    {
       "source": "RE 479/2026",
       "target": "RDC 585/2021",
+      "relacao": "cita"
+    },
+    {
+      "source": "RE 4792/2026",
+      "target": "RDC 585/2021",
+      "relacao": "cita"
+    },
+    {
+      "source": "RE 4792/2026",
+      "target": "RE 4150/2026",
       "relacao": "cita"
     },
     {
