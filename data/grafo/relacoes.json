@@ -54969,6 +54969,18 @@
       "arquivo": "data/normas/cpb/2026/cpb-1440.md"
     },
     {
+      "id": "CPB 1441/2026",
+      "tipo": "CPB",
+      "numero": "1441",
+      "ano": "2026",
+      "data_ato": "04/12/2026",
+      "data_promulgacao": "04/12/2026",
+      "data_publicacao_dou": "08/12/2026",
+      "situacao": "vigente",
+      "ementa": "Proposta de Instrução Normativa que inclui o ingrediente ativo OXX - Oxitetraciclina, na Relação dos Ingredientes Ativos de Agrotóxicos, Saneantes Desinfestantes e Preservativos de Madeira, publicada por meio da Instrução Normativa - IN nº 103, de 19 de outubro de 2021.",
+      "arquivo": "data/normas/cpb/2026/cpb-1441.md"
+    },
+    {
       "id": "CPB 2/2026",
       "tipo": "CPB",
       "numero": "2",
@@ -65163,6 +65175,18 @@
       "situacao": "vigente",
       "ementa": "Torna pública as Decisões Administrativas referentes aos processos relacionados.",
       "arquivo": "data/normas/dep/2026/dep-147.md"
+    },
+    {
+      "id": "DEP 148/2026",
+      "tipo": "DEP",
+      "numero": "148",
+      "ano": "2026",
+      "data_ato": "07/12/2026",
+      "data_promulgacao": "07/12/2026",
+      "data_publicacao_dou": "08/12/2026",
+      "situacao": "vigente",
+      "ementa": "Torna pública as Decisões Administrativas referentes aos processos relacionados.",
+      "arquivo": "data/normas/dep/2026/dep-148.md"
     },
     {
       "id": "DEP 15/2026",
@@ -138863,6 +138887,54 @@
       "situacao": "vigente",
       "ementa": "Autoriza o afastamento do país de servidor da Agência Nacional de Vigilância Sanitária - Anvisa, para realização de inspeção sanitária internacional.",
       "arquivo": "data/normas/portaria/2026/portaria-1341.md"
+    },
+    {
+      "id": "PORTARIA 1343/2026",
+      "tipo": "PORTARIA",
+      "numero": "1343",
+      "ano": "2026",
+      "data_ato": "07/12/2026",
+      "data_promulgacao": "07/12/2026",
+      "data_publicacao_dou": "08/12/2026",
+      "situacao": "vigente",
+      "ementa": "Designa, servidor da Agência Nacional de Vigilância Sanitária - Anvisa, para exercer o encargo de substituto de Coordenador, da Coordenação do Sistema de Gestão da Qualidade da Agência Nacional de Vigilância Sanitária, do Gabinete do Diretor-Presidente.",
+      "arquivo": "data/normas/portaria/2026/portaria-1343.md"
+    },
+    {
+      "id": "PORTARIA 1344/2026",
+      "tipo": "PORTARIA",
+      "numero": "1344",
+      "ano": "2026",
+      "data_ato": "07/12/2026",
+      "data_promulgacao": "07/12/2026",
+      "data_publicacao_dou": "08/12/2026",
+      "situacao": "vigente",
+      "ementa": "Designa, servidor da Agência Nacional de Vigilância Sanitária - Anvisa, para exercer o encargo de substituto de Gerente- Geral, da Gerência-Geral de Inspeção e Fiscalização Sanitária.",
+      "arquivo": "data/normas/portaria/2026/portaria-1344.md"
+    },
+    {
+      "id": "PORTARIA 1345/2026",
+      "tipo": "PORTARIA",
+      "numero": "1345",
+      "ano": "2026",
+      "data_ato": "07/12/2026",
+      "data_promulgacao": "07/12/2026",
+      "data_publicacao_dou": "08/12/2026",
+      "situacao": "vigente",
+      "ementa": "Designa, servidor da Agência Nacional de Vigilância Sanitária - Anvisa, para exercer o encargo de substituto de Gerente-Geral, da Gerência-Geral de Inspeção e Fiscalização Sanitária.",
+      "arquivo": "data/normas/portaria/2026/portaria-1345.md"
+    },
+    {
+      "id": "PORTARIA 1346/2026",
+      "tipo": "PORTARIA",
+      "numero": "1346",
+      "ano": "2026",
+      "data_ato": "07/12/2026",
+      "data_promulgacao": "07/12/2026",
+      "data_publicacao_dou": "08/12/2026",
+      "situacao": "vigente",
+      "ementa": "Designa, servidor da Agência Nacional de Vigilância Sanitária - Anvisa, para exercer o encargo de substituto de Gerente, da Gerência de Avaliação de Produtos Biológicos.",
+      "arquivo": "data/normas/portaria/2026/portaria-1346.md"
     },
     {
       "id": "PORTARIA 14/2026",
@@ -435021,6 +435093,66 @@
       "arquivo": "data/normas/re/2026/re-4793.md"
     },
     {
+      "id": "RE 4794/2026",
+      "tipo": "RE",
+      "numero": "4794",
+      "ano": "2026",
+      "data_ato": "07/12/2026",
+      "data_promulgacao": "07/12/2026",
+      "data_publicacao_dou": "08/12/2026",
+      "situacao": "vigente",
+      "ementa": "Torna insubsistente, única e exclusivamente, a publicação de concessão de Autorização Especial para a empresa citada, publicada pela Resolução - RE nº 3.095, de 6 de agosto de 2026.",
+      "arquivo": "data/normas/re/2026/re-4794.md"
+    },
+    {
+      "id": "RE 4795/2026",
+      "tipo": "RE",
+      "numero": "4795",
+      "ano": "2026",
+      "data_ato": "07/12/2026",
+      "data_promulgacao": "07/12/2026",
+      "data_publicacao_dou": "08/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere o pedido de Alteração de Autorização de Funcionamento de Empresas nos setores de saneantes, produtos para saúde, medicamentos, insumos farmacêuticos, cosméticos e farmácias e drogarias, conforme os motivos especificados no anexo desta Resolução.",
+      "arquivo": "data/normas/re/2026/re-4795.md"
+    },
+    {
+      "id": "RE 4796/2026",
+      "tipo": "RE",
+      "numero": "4796",
+      "ano": "2026",
+      "data_ato": "07/12/2026",
+      "data_promulgacao": "07/12/2026",
+      "data_publicacao_dou": "08/12/2026",
+      "situacao": "vigente",
+      "ementa": "Indefere o pedido de Alteração de Autorização de Funcionamento de Empresas nos setores de saneantes, produtos para saúde, medicamentos, insumos farmacêuticos, cosméticos e farmácias e drogarias, conforme os motivos especificados no anexo desta Resolução.",
+      "arquivo": "data/normas/re/2026/re-4796.md"
+    },
+    {
+      "id": "RE 4797/2026",
+      "tipo": "RE",
+      "numero": "4797",
+      "ano": "2026",
+      "data_ato": "07/12/2026",
+      "data_promulgacao": "07/12/2026",
+      "data_publicacao_dou": "08/12/2026",
+      "situacao": "vigente",
+      "ementa": "Cancela a Autorização de Funcionamento a empresas dos setores de comércio de alimentos, cosméticos, perfumes, produtos de higiene e saúde, e dispensação de medicamentos, conforme especificações no anexo desta Resolução.",
+      "arquivo": "data/normas/re/2026/re-4797.md"
+    },
+    {
+      "id": "RE 4798/2026",
+      "tipo": "RE",
+      "numero": "4798",
+      "ano": "2026",
+      "data_ato": "07/12/2026",
+      "data_promulgacao": "07/12/2026",
+      "data_publicacao_dou": "08/12/2026",
+      "situacao": "vigente",
+      "ementa": "Torna insubsistente, única e exclusivamente, a publicação de alteração de Autorização de Funcionamento (AFE) e de Autorização Especial (AE) para a empresa citada, publicada pela Resolução - RE n° 3.839, de 28 de setembro de 2026.",
+      "arquivo": "data/normas/re/2026/re-4798.md"
+    },
+    {
       "id": "RE 48/2026",
       "tipo": "RE",
       "numero": "48",
@@ -483179,6 +483311,16 @@
     {
       "source": "CPB 1440/2026",
       "target": "CPB 1440/2026",
+      "relacao": "cita"
+    },
+    {
+      "source": "CPB 1441/2026",
+      "target": "CPB 1441/2026",
+      "relacao": "cita"
+    },
+    {
+      "source": "CPB 1441/2026",
+      "target": "TAP 119/2021",
       "relacao": "cita"
     },
     {
@@ -706399,6 +706541,26 @@
     {
       "source": "RE 4792/2026",
       "target": "RE 4150/2026",
+      "relacao": "cita"
+    },
+    {
+      "source": "RE 4794/2026",
+      "target": "RDC 585/2021",
+      "relacao": "cita"
+    },
+    {
+      "source": "RE 4794/2026",
+      "target": "RE 3095/2026",
+      "relacao": "cita"
+    },
+    {
+      "source": "RE 4798/2026",
+      "target": "RDC 585/2021",
+      "relacao": "cita"
+    },
+    {
+      "source": "RE 4798/2026",
+      "target": "RE 3839/2026",
       "relacao": "cita"
     },
     {

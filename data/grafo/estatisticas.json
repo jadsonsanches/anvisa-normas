@@ -1,6 +1,6 @@
 {
-  "totalNormas": 36351,
-  "vigentes": 35957,
+  "totalNormas": 36362,
+  "vigentes": 35968,
   "revogadas": 394,
   "porTipo": {
     "AAP": 1,
@@ -25,13 +25,13 @@
     "CNC": 30,
     "CNV": 1,
     "CON": 13,
-    "CPB": 364,
+    "CPB": 365,
     "CRI": 10,
     "CTD": 15,
     "DCP": 7,
     "DCS": 5,
     "DEM": 1,
-    "DEP": 774,
+    "DEP": 775,
     "DES": 396,
     "DIN": 1,
     "DIS": 55,
@@ -70,12 +70,12 @@
     "PEN": 28,
     "PIM": 1,
     "PLA": 3,
-    "PORTARIA": 2230,
+    "PORTARIA": 2234,
     "PRD": 1,
     "PRF": 2,
     "PRG": 71,
     "RDC": 449,
-    "RE": 24382,
+    "RE": 24387,
     "REC": 1,
     "REQ": 1,
     "RLT": 13,
@@ -88,5 +88,5 @@
     "VAC": 48,
     "VTO": 751
   },
-  "totalRelacoes": 53092
+  "totalRelacoes": 53098
 }
