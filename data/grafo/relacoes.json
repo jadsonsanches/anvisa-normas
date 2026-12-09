@@ -100225,6 +100225,18 @@
       "arquivo": "data/normas/re/2025/re-2100.md"
     },
     {
+      "id": "NOF 11/2026",
+      "tipo": "NOF",
+      "numero": "11",
+      "ano": "2026",
+      "data_ato": "15/12/2026",
+      "data_promulgacao": "15/12/2026",
+      "data_publicacao_dou": "09/12/2026",
+      "situacao": "vigente",
+      "ementa": "Notifica a J L Nunes de Souza, sobre a instauração de Processos Administrativos, concedendo prazo para ciência e para apresentação de recurso, conforme os prazos estabelecidos neste edital.",
+      "arquivo": "data/normas/nof/2026/nof-11.md"
+    },
+    {
       "id": "NOF 12/2026",
       "tipo": "NOF",
       "numero": "12",
@@ -138935,6 +138947,54 @@
       "situacao": "vigente",
       "ementa": "Designa, servidor da Agência Nacional de Vigilância Sanitária - Anvisa, para exercer o encargo de substituto de Gerente, da Gerência de Avaliação de Produtos Biológicos.",
       "arquivo": "data/normas/portaria/2026/portaria-1346.md"
+    },
+    {
+      "id": "PORTARIA 1347/2026",
+      "tipo": "PORTARIA",
+      "numero": "1347",
+      "ano": "2026",
+      "data_ato": "08/12/2026",
+      "data_promulgacao": "08/12/2026",
+      "data_publicacao_dou": "09/12/2026",
+      "situacao": "vigente",
+      "ementa": "Declara, vacância do cargo de Técnico Administrativo, ocupado por servidor da Agência Nacional de Vigilância Sanitária - Anvisa.",
+      "arquivo": "data/normas/portaria/2026/portaria-1347.md"
+    },
+    {
+      "id": "PORTARIA 1348/2026",
+      "tipo": "PORTARIA",
+      "numero": "1348",
+      "ano": "2026",
+      "data_ato": "08/12/2026",
+      "data_promulgacao": "08/12/2026",
+      "data_publicacao_dou": "09/12/2026",
+      "situacao": "vigente",
+      "ementa": "Designa, servidor da Agência Nacional de Vigilância Sanitária - Anvisa, para exercer o encargo de substituto de Coordenador, da Coordenação de Articulação Interfederativa do Sistema Nacional de Vigilância Sanitária.",
+      "arquivo": "data/normas/portaria/2026/portaria-1348.md"
+    },
+    {
+      "id": "PORTARIA 1349/2026",
+      "tipo": "PORTARIA",
+      "numero": "1349",
+      "ano": "2026",
+      "data_ato": "08/12/2026",
+      "data_promulgacao": "08/12/2026",
+      "data_publicacao_dou": "09/12/2026",
+      "situacao": "vigente",
+      "ementa": "Autoriza o afastamento do país de servidor da Agência Nacional de Vigilância Sanitária - Anvisa, para realização de inspeção sanitária internacional.",
+      "arquivo": "data/normas/portaria/2026/portaria-1349.md"
+    },
+    {
+      "id": "PORTARIA 1350/2026",
+      "tipo": "PORTARIA",
+      "numero": "1350",
+      "ano": "2026",
+      "data_ato": "08/12/2026",
+      "data_promulgacao": "08/12/2026",
+      "data_publicacao_dou": "09/12/2026",
+      "situacao": "vigente",
+      "ementa": "Autoriza o afastamento do país de servidor da Agência Nacional de Vigilância Sanitária - Anvisa, para realização de inspeção sanitária internacional.",
+      "arquivo": "data/normas/portaria/2026/portaria-1350.md"
     },
     {
       "id": "PORTARIA 14/2026",
@@ -435153,6 +435213,18 @@
       "arquivo": "data/normas/re/2026/re-4798.md"
     },
     {
+      "id": "RE 4799/2026",
+      "tipo": "RE",
+      "numero": "4799",
+      "ano": "2026",
+      "data_ato": "07/12/2026",
+      "data_promulgacao": "07/12/2026",
+      "data_publicacao_dou": "09/12/2026",
+      "situacao": "vigente",
+      "ementa": "Revoga a Resolução - RE nº 3.336, de 24 de agosto de 2026.",
+      "arquivo": "data/normas/re/2026/re-4799.md"
+    },
+    {
       "id": "RE 48/2026",
       "tipo": "RE",
       "numero": "48",
@@ -435175,6 +435247,78 @@
       "situacao": "vigente",
       "ementa": "Aprova os atos de avaliação toxicológica para fins de pós-registro de produtos agrotóxicos, componentes e afins, identificados no anexo, com o respectivo resultado da análise.",
       "arquivo": "data/normas/re/2026/re-480.md"
+    },
+    {
+      "id": "RE 4800/2026",
+      "tipo": "RE",
+      "numero": "4800",
+      "ano": "2026",
+      "data_ato": "08/12/2026",
+      "data_promulgacao": "08/12/2026",
+      "data_publicacao_dou": "09/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere o pedido de Alteração de Autorização de Funcionamento de Empresas nos setores de saneantes, produtos para saúde, medicamentos, insumos farmacêuticos, cosméticos e farmácias e drogarias, conforme os motivos especificados no anexo desta Resolução.",
+      "arquivo": "data/normas/re/2026/re-4800.md"
+    },
+    {
+      "id": "RE 4801/2026",
+      "tipo": "RE",
+      "numero": "4801",
+      "ano": "2026",
+      "data_ato": "08/12/2026",
+      "data_promulgacao": "08/12/2026",
+      "data_publicacao_dou": "09/12/2026",
+      "situacao": "vigente",
+      "ementa": "Indefere o pedido de Alteração de Autorização de Funcionamento de Empresas nos setores de saneantes, produtos para saúde, medicamentos, insumos farmacêuticos, cosméticos e farmácias e drogarias, conforme os motivos especificados no anexo desta Resolução.",
+      "arquivo": "data/normas/re/2026/re-4801.md"
+    },
+    {
+      "id": "RE 4802/2026",
+      "tipo": "RE",
+      "numero": "4802",
+      "ano": "2026",
+      "data_ato": "08/12/2026",
+      "data_promulgacao": "08/12/2026",
+      "data_publicacao_dou": "09/12/2026",
+      "situacao": "vigente",
+      "ementa": "Cancela a Autorização de Funcionamento a empresas dos setores de comércio de alimentos, cosméticos, perfumes, produtos de higiene e saúde, e dispensação de medicamentos, conforme especificações no anexo desta Resolução.",
+      "arquivo": "data/normas/re/2026/re-4802.md"
+    },
+    {
+      "id": "RE 4803/2026",
+      "tipo": "RE",
+      "numero": "4803",
+      "ano": "2026",
+      "data_ato": "08/12/2026",
+      "data_promulgacao": "08/12/2026",
+      "data_publicacao_dou": "09/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere petições relacionadas à Coordenação de Pesquisa Clínica em Medicamentos e Produtos Biológicos, conforme anexo.",
+      "arquivo": "data/normas/re/2026/re-4803.md"
+    },
+    {
+      "id": "RE 4804/2026",
+      "tipo": "RE",
+      "numero": "4804",
+      "ano": "2026",
+      "data_ato": "08/12/2026",
+      "data_promulgacao": "08/12/2026",
+      "data_publicacao_dou": "09/12/2026",
+      "situacao": "vigente",
+      "ementa": "Autoriza a implementação das petições relacionadas à Coordenação de Pesquisa Clínica em Medicamentos e Produtos Biológicos, por decurso de prazo, conforme anexo.",
+      "arquivo": "data/normas/re/2026/re-4804.md"
+    },
+    {
+      "id": "RE 4805/2026",
+      "tipo": "RE",
+      "numero": "4805",
+      "ano": "2026",
+      "data_ato": "08/12/2026",
+      "data_promulgacao": "08/12/2026",
+      "data_publicacao_dou": "09/12/2026",
+      "situacao": "vigente",
+      "ementa": "Publica o cancelamento a pedido das petições/processos relacionadas à Coordenação de Pesquisa Clínica em Medicamentos e Produtos Biológicos, conforme anexo.",
+      "arquivo": "data/normas/re/2026/re-4805.md"
     },
     {
       "id": "RE 481/2026",
@@ -706561,6 +706705,26 @@
     {
       "source": "RE 4798/2026",
       "target": "RE 3839/2026",
+      "relacao": "cita"
+    },
+    {
+      "source": "RE 4799/2026",
+      "target": "LEI 9784/1999",
+      "relacao": "baseada_em"
+    },
+    {
+      "source": "RE 4799/2026",
+      "target": "RDC 585/2021",
+      "relacao": "cita"
+    },
+    {
+      "source": "RE 4799/2026",
+      "target": "RE 3336/2026",
+      "relacao": "cita"
+    },
+    {
+      "source": "RE 4799/2026",
+      "target": "RDC 665/2022",
       "relacao": "cita"
     },
     {
