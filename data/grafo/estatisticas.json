@@ -1,6 +1,6 @@
 {
-  "totalNormas": 36384,
-  "vigentes": 35990,
+  "totalNormas": 36396,
+  "vigentes": 36002,
   "revogadas": 394,
   "porTipo": {
     "AAP": 1,
@@ -10,7 +10,7 @@
     "AIR": 2,
     "APE": 63,
     "APO": 66,
-    "ARO": 329,
+    "ARO": 332,
     "ARR": 13,
     "ATA": 136,
     "ATO": 2,
@@ -31,7 +31,7 @@
     "DCP": 7,
     "DCS": 5,
     "DEM": 1,
-    "DEP": 776,
+    "DEP": 778,
     "DES": 396,
     "DIN": 1,
     "DIS": 55,
@@ -75,7 +75,7 @@
     "PRF": 2,
     "PRG": 71,
     "RDC": 449,
-    "RE": 24398,
+    "RE": 24405,
     "REC": 1,
     "REQ": 1,
     "RLT": 13,
@@ -88,5 +88,5 @@
     "VAC": 48,
     "VTO": 751
   },
-  "totalRelacoes": 53102
+  "totalRelacoes": 53110
 }

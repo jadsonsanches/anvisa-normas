@@ -42301,6 +42301,42 @@
       "arquivo": "data/normas/aro/2026/aro-1814.md"
     },
     {
+      "id": "ARO 1815/2026",
+      "tipo": "ARO",
+      "numero": "1815",
+      "ano": "2026",
+      "data_ato": "10/12/2026",
+      "data_promulgacao": "10/12/2026",
+      "data_publicacao_dou": "11/12/2026",
+      "situacao": "vigente",
+      "ementa": "Decide sobre recursos apresentados pela Agência Nacional de Vigilância Sanitária - Anvisa, conforme deliberações em Reunião Ordinária Pública - ROP nº 22/2026, nos termos do Regimento Interno da Agência e demais normativos aplicáveis.",
+      "arquivo": "data/normas/aro/2026/aro-1815.md"
+    },
+    {
+      "id": "ARO 1816/2026",
+      "tipo": "ARO",
+      "numero": "1816",
+      "ano": "2026",
+      "data_ato": "10/12/2026",
+      "data_promulgacao": "10/12/2026",
+      "data_publicacao_dou": "11/12/2026",
+      "situacao": "vigente",
+      "ementa": "Decide sobre recursos administrativos incluídos na pauta pela Agência Nacional de Vigilância Sanitária - Anvisa, conforme deliberações em Reunião Ordinária Pública - ROP nº 22/2026, nos termos do Regimento Interno da Agência e demais normativos aplicáveis.",
+      "arquivo": "data/normas/aro/2026/aro-1816.md"
+    },
+    {
+      "id": "ARO 1817/2026",
+      "tipo": "ARO",
+      "numero": "1817",
+      "ano": "2026",
+      "data_ato": "10/12/2026",
+      "data_promulgacao": "10/12/2026",
+      "data_publicacao_dou": "11/12/2026",
+      "situacao": "vigente",
+      "ementa": "Decide sobre recursos administrativos apresentados contra decisões de autuações e sanções aplicadas pela Agência Nacional de Vigilância Sanitária - Anvisa, conforme deliberações em Sessão de Julgamento Ordinária - SJO nº 32/2026, nos termos do Regimento Interno da Agência e demais normativos aplicáveis.",
+      "arquivo": "data/normas/aro/2026/aro-1817.md"
+    },
+    {
       "id": "ARR 1/2021",
       "tipo": "ARR",
       "numero": "1",
@@ -65211,6 +65247,30 @@
       "situacao": "vigente",
       "ementa": "Torna pública a Decisão Administrativa referente ao processo relacionado.",
       "arquivo": "data/normas/dep/2026/dep-15.md"
+    },
+    {
+      "id": "DEP 150/2026",
+      "tipo": "DEP",
+      "numero": "150",
+      "ano": "2026",
+      "data_ato": "09/12/2026",
+      "data_promulgacao": "09/12/2026",
+      "data_publicacao_dou": "11/12/2026",
+      "situacao": "vigente",
+      "ementa": "Retira o efeito suspensivo do recurso a seguir especificado, mantendo os termos da decisão recorrida até a deliberação recursal.",
+      "arquivo": "data/normas/dep/2026/dep-150.md"
+    },
+    {
+      "id": "DEP 151/2026",
+      "tipo": "DEP",
+      "numero": "151",
+      "ano": "2026",
+      "data_ato": "10/12/2026",
+      "data_promulgacao": "10/12/2026",
+      "data_publicacao_dou": "11/12/2026",
+      "situacao": "vigente",
+      "ementa": "Prorroga, o prazo para que sejam apresentadas críticas e sugestões relativas à proposta de Resolução da Diretoria Colegiada - RDC que dispõe sobre o funcionamento do ambiente regulatório experimental (Sandbox Regulatório), objeto da Consulta Pública nº 1.427, de 2 de outubro de 2026.",
+      "arquivo": "data/normas/dep/2026/dep-151.md"
     },
     {
       "id": "DEP 16/2026",
@@ -435381,6 +435441,18 @@
       "arquivo": "data/normas/re/2026/re-4805.md"
     },
     {
+      "id": "RE 4806/2026",
+      "tipo": "RE",
+      "numero": "4806",
+      "ano": "2026",
+      "data_ato": "09/12/2026",
+      "data_promulgacao": "09/12/2026",
+      "data_publicacao_dou": "11/12/2026",
+      "situacao": "vigente",
+      "ementa": "Adota as medidas preventivas estabelecidas no anexo, conforme especificado pela Agência Nacional de Vigilância Sanitária.",
+      "arquivo": "data/normas/re/2026/re-4806.md"
+    },
+    {
       "id": "RE 4807/2026",
       "tipo": "RE",
       "numero": "4807",
@@ -435405,6 +435477,18 @@
       "arquivo": "data/normas/re/2026/re-4808.md"
     },
     {
+      "id": "RE 4809/2026",
+      "tipo": "RE",
+      "numero": "4809",
+      "ano": "2026",
+      "data_ato": "09/12/2026",
+      "data_promulgacao": "09/12/2026",
+      "data_publicacao_dou": "11/12/2026",
+      "situacao": "vigente",
+      "ementa": "Revoga a Resolução - RE nº 3.334, de 24 de agosto de 2026.",
+      "arquivo": "data/normas/re/2026/re-4809.md"
+    },
+    {
       "id": "RE 481/2026",
       "tipo": "RE",
       "numero": "481",
@@ -435415,6 +435499,30 @@
       "situacao": "vigente",
       "ementa": "Aprova os atos de avaliação toxicológica para fins de alteração de formulação e reclassificação de produtos agrotóxicos, componentes e afins, identificados no anexo, com o respectivo resultado da análise.",
       "arquivo": "data/normas/re/2026/re-481.md"
+    },
+    {
+      "id": "RE 4810/2026",
+      "tipo": "RE",
+      "numero": "4810",
+      "ano": "2026",
+      "data_ato": "09/12/2026",
+      "data_promulgacao": "09/12/2026",
+      "data_publicacao_dou": "11/12/2026",
+      "situacao": "vigente",
+      "ementa": "Adota as medidas cautelares estabelecidas no anexo, conforme especificado pela Agência Nacional de Vigilância Sanitária.",
+      "arquivo": "data/normas/re/2026/re-4810.md"
+    },
+    {
+      "id": "RE 4811/2026",
+      "tipo": "RE",
+      "numero": "4811",
+      "ano": "2026",
+      "data_ato": "09/12/2026",
+      "data_promulgacao": "09/12/2026",
+      "data_publicacao_dou": "11/12/2026",
+      "situacao": "vigente",
+      "ementa": "Revoga a Resolução - RE nº 3.501, de 4 de setembro de 2026.",
+      "arquivo": "data/normas/re/2026/re-4811.md"
     },
     {
       "id": "RE 4812/2026",
@@ -435451,6 +435559,42 @@
       "situacao": "vigente",
       "ementa": "Aprova os atos de avaliação toxicológica de produtos agrotóxicos, componentes e afins, identificados no anexo, com o respectivo resultado da análise.",
       "arquivo": "data/normas/re/2026/re-482.md"
+    },
+    {
+      "id": "RE 4822/2026",
+      "tipo": "RE",
+      "numero": "4822",
+      "ano": "2026",
+      "data_ato": "10/12/2026",
+      "data_promulgacao": "10/12/2026",
+      "data_publicacao_dou": "11/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere o pedido de Alteração de Autorização de Funcionamento de Empresas nos setores de saneantes, produtos para saúde, medicamentos, insumos farmacêuticos, cosméticos e farmácias e drogarias, conforme os motivos especificados no anexo desta Resolução.",
+      "arquivo": "data/normas/re/2026/re-4822.md"
+    },
+    {
+      "id": "RE 4823/2026",
+      "tipo": "RE",
+      "numero": "4823",
+      "ano": "2026",
+      "data_ato": "10/12/2026",
+      "data_promulgacao": "10/12/2026",
+      "data_publicacao_dou": "11/12/2026",
+      "situacao": "vigente",
+      "ementa": "Indefere o pedido de Alteração de Autorização de Funcionamento de Empresas nos setores de saneantes, produtos para saúde, medicamentos, insumos farmacêuticos, cosméticos e farmácias e drogarias, conforme os motivos especificados no anexo desta Resolução.",
+      "arquivo": "data/normas/re/2026/re-4823.md"
+    },
+    {
+      "id": "RE 4824/2026",
+      "tipo": "RE",
+      "numero": "4824",
+      "ano": "2026",
+      "data_ato": "10/12/2026",
+      "data_promulgacao": "10/12/2026",
+      "data_publicacao_dou": "11/12/2026",
+      "situacao": "vigente",
+      "ementa": "Cancela a Autorização de Funcionamento a empresas dos setores de comércio de alimentos, cosméticos, perfumes, produtos de higiene e saúde, e dispensação de medicamentos, conforme especificações no anexo desta Resolução.",
+      "arquivo": "data/normas/re/2026/re-4824.md"
     },
     {
       "id": "RE 483/2026",
@@ -489455,6 +489599,16 @@
     {
       "source": "DEP 15/2026",
       "target": "RDC 585/2021",
+      "relacao": "cita"
+    },
+    {
+      "source": "DEP 151/2026",
+      "target": "RDC 585/2021",
+      "relacao": "cita"
+    },
+    {
+      "source": "DEP 151/2026",
+      "target": "CPB 1427/2026",
       "relacao": "cita"
     },
     {
@@ -706858,8 +707012,38 @@
       "relacao": "cita"
     },
     {
+      "source": "RE 4809/2026",
+      "target": "LEI 9784/1999",
+      "relacao": "baseada_em"
+    },
+    {
+      "source": "RE 4809/2026",
+      "target": "RDC 585/2021",
+      "relacao": "cita"
+    },
+    {
+      "source": "RE 4809/2026",
+      "target": "RE 3334/2026",
+      "relacao": "cita"
+    },
+    {
+      "source": "RE 4809/2026",
+      "target": "RDC 665/2022",
+      "relacao": "cita"
+    },
+    {
       "source": "RE 481/2026",
       "target": "RDC 585/2021",
+      "relacao": "cita"
+    },
+    {
+      "source": "RE 4811/2026",
+      "target": "RDC 585/2021",
+      "relacao": "cita"
+    },
+    {
+      "source": "RE 4811/2026",
+      "target": "RE 3501/2026",
       "relacao": "cita"
     },
     {
