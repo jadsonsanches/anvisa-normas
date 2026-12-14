@@ -1,6 +1,6 @@
 {
-  "totalNormas": 36396,
-  "vigentes": 36002,
+  "totalNormas": 36463,
+  "vigentes": 36069,
   "revogadas": 394,
   "porTipo": {
     "AAP": 1,
@@ -31,7 +31,7 @@
     "DCP": 7,
     "DCS": 5,
     "DEM": 1,
-    "DEP": 778,
+    "DEP": 779,
     "DES": 396,
     "DIN": 1,
     "DIS": 55,
@@ -75,7 +75,7 @@
     "PRF": 2,
     "PRG": 71,
     "RDC": 449,
-    "RE": 24405,
+    "RE": 24471,
     "REC": 1,
     "REQ": 1,
     "RLT": 13,
@@ -88,5 +88,5 @@
     "VAC": 48,
     "VTO": 751
   },
-  "totalRelacoes": 53110
+  "totalRelacoes": 53149
 }
