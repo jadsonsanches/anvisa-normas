@@ -55017,6 +55017,18 @@
       "arquivo": "data/normas/cpb/2026/cpb-1441.md"
     },
     {
+      "id": "CPB 1818/2026",
+      "tipo": "CPB",
+      "numero": "1818",
+      "ano": "2026",
+      "data_ato": "11/12/2026",
+      "data_promulgacao": "11/12/2026",
+      "data_publicacao_dou": "15/12/2026",
+      "situacao": "vigente",
+      "ementa": "Proposta de Instrução Normativa que altera a Instrução Normativa - IN nº 211, de 1º de março de 2023, que estabelece as funções tecnológicas, os limites máximos e as condições de uso para os aditivos alimentares e os coadjuvantes de tecnologia autorizados para uso em alimentos.",
+      "arquivo": "data/normas/cpb/2026/cpb-1818.md"
+    },
+    {
       "id": "CPB 2/2026",
       "tipo": "CPB",
       "numero": "2",
@@ -436473,6 +436485,42 @@
       "arquivo": "data/normas/re/2026/re-4884.md"
     },
     {
+      "id": "RE 4885/2026",
+      "tipo": "RE",
+      "numero": "4885",
+      "ano": "2026",
+      "data_ato": "14/12/2026",
+      "data_promulgacao": "14/12/2026",
+      "data_publicacao_dou": "15/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere o pedido de Alteração de Autorização de Funcionamento de Empresas nos setores de saneantes, produtos para saúde, medicamentos, insumos farmacêuticos, cosméticos e farmácias e drogarias, conforme os motivos especificados no anexo desta Resolução.",
+      "arquivo": "data/normas/re/2026/re-4885.md"
+    },
+    {
+      "id": "RE 4886/2026",
+      "tipo": "RE",
+      "numero": "4886",
+      "ano": "2026",
+      "data_ato": "14/12/2026",
+      "data_promulgacao": "14/12/2026",
+      "data_publicacao_dou": "15/12/2026",
+      "situacao": "vigente",
+      "ementa": "Cancela a Autorização de Funcionamento a empresas dos setores de comércio de alimentos, cosméticos, perfumes, produtos de higiene e saúde, e dispensação de medicamentos, conforme especificações no anexo desta Resolução.",
+      "arquivo": "data/normas/re/2026/re-4886.md"
+    },
+    {
+      "id": "RE 4889/2026",
+      "tipo": "RE",
+      "numero": "4889",
+      "ano": "2026",
+      "data_ato": "14/12/2026",
+      "data_promulgacao": "14/12/2026",
+      "data_publicacao_dou": "15/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere petições relacionadas à Coordenação de Pesquisa Clínica em Medicamentos e Produtos Biológicos, conforme anexo.",
+      "arquivo": "data/normas/re/2026/re-4889.md"
+    },
+    {
       "id": "RE 489/2026",
       "tipo": "RE",
       "numero": "489",
@@ -436483,6 +436531,18 @@
       "situacao": "vigente",
       "ementa": "Publica a desistência de solicitação de credenciamento do(s) laboratório(s) constante(s) no anexo.",
       "arquivo": "data/normas/re/2026/re-489.md"
+    },
+    {
+      "id": "RE 4890/2026",
+      "tipo": "RE",
+      "numero": "4890",
+      "ano": "2026",
+      "data_ato": "14/12/2026",
+      "data_promulgacao": "14/12/2026",
+      "data_publicacao_dou": "15/12/2026",
+      "situacao": "vigente",
+      "ementa": "Autoriza a implementação das petições relacionadas à Coordenação de Pesquisa Clínica em Medicamentos e Produtos Biológicos, por decurso de prazo, conforme anexo.",
+      "arquivo": "data/normas/re/2026/re-4890.md"
     },
     {
       "id": "RE 49/2026",
@@ -484533,6 +484593,16 @@
     {
       "source": "CPB 1441/2026",
       "target": "TAP 119/2021",
+      "relacao": "cita"
+    },
+    {
+      "source": "CPB 1818/2026",
+      "target": "CPB 1818/2026",
+      "relacao": "cita"
+    },
+    {
+      "source": "CPB 1818/2026",
+      "target": "TAP 50/2023",
       "relacao": "cita"
     },
     {
