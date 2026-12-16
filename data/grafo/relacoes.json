@@ -100365,6 +100365,18 @@
       "ementa": "Norma citada oficialmente no acervo. Texto integral e metadados serão integrados em coletas complementares do ano 2020."
     },
     {
+      "id": "NOF 13/2026",
+      "tipo": "NOF",
+      "numero": "13",
+      "ano": "2026",
+      "data_ato": "15/12/2026",
+      "data_promulgacao": "15/12/2026",
+      "data_publicacao_dou": "16/12/2026",
+      "situacao": "vigente",
+      "ementa": "Notifica a Conexo Group Facilities Ltda., para que tome ciência de que foram aplicadas nesta Agência as sanções de impedimento de licitar e contratar com a União pelo período de 1 (um) mês e multa.",
+      "arquivo": "data/normas/nof/2026/nof-13.md"
+    },
+    {
       "id": "NOF 15/2026",
       "tipo": "NOF",
       "numero": "15",
@@ -139141,6 +139153,54 @@
       "arquivo": "data/normas/portaria/2026/portaria-1353.md"
     },
     {
+      "id": "PORTARIA 1356/2026",
+      "tipo": "PORTARIA",
+      "numero": "1356",
+      "ano": "2026",
+      "data_ato": "15/12/2026",
+      "data_promulgacao": "15/12/2026",
+      "data_publicacao_dou": "16/12/2026",
+      "situacao": "vigente",
+      "ementa": "Designa, servidor da Agência Nacional de Vigilância Sanitária - Anvisa, para exercer o encargo de substituto de Gerente-Geral, da Gerência-Geral de Tecnologia em Serviços de Saúde.",
+      "arquivo": "data/normas/portaria/2026/portaria-1356.md"
+    },
+    {
+      "id": "PORTARIA 1357/2026",
+      "tipo": "PORTARIA",
+      "numero": "1357",
+      "ano": "2026",
+      "data_ato": "15/12/2026",
+      "data_promulgacao": "15/12/2026",
+      "data_publicacao_dou": "16/12/2026",
+      "situacao": "vigente",
+      "ementa": "Designa, servidor da Agência Nacional de Vigilância Sanitária - Anvisa, para exercer o encargo de substituto de Coordenador, da Coordenação de Gestão da Qualidade em Processos Organizacionais.",
+      "arquivo": "data/normas/portaria/2026/portaria-1357.md"
+    },
+    {
+      "id": "PORTARIA 1358/2026",
+      "tipo": "PORTARIA",
+      "numero": "1358",
+      "ano": "2026",
+      "data_ato": "15/12/2026",
+      "data_promulgacao": "15/12/2026",
+      "data_publicacao_dou": "16/12/2026",
+      "situacao": "vigente",
+      "ementa": "Designa, servidor da Agência Nacional de Vigilância Sanitária - Anvisa, para exercer o encargo de substituto de Coordenador, da Coordenação de Processo Administrativo Sanitário.",
+      "arquivo": "data/normas/portaria/2026/portaria-1358.md"
+    },
+    {
+      "id": "PORTARIA 1359/2026",
+      "tipo": "PORTARIA",
+      "numero": "1359",
+      "ano": "2026",
+      "data_ato": "15/12/2026",
+      "data_promulgacao": "15/12/2026",
+      "data_publicacao_dou": "16/12/2026",
+      "situacao": "vigente",
+      "ementa": "Declara, vacância do cargo de Técnico em Regulação e Vigilância Sanitária, ocupado por servidor da Agência Nacional de Vigilância Sanitária - Anvisa.",
+      "arquivo": "data/normas/portaria/2026/portaria-1359.md"
+    },
+    {
       "id": "PORTARIA 14/2026",
       "tipo": "PORTARIA",
       "numero": "14",
@@ -147433,6 +147493,18 @@
       "arquivo": "data/normas/re/2014/re-1656.md"
     },
     {
+      "id": "RE 2098/2014",
+      "tipo": "RE",
+      "numero": "2098",
+      "ano": "2014",
+      "data_ato": "30/05/2014",
+      "data_promulgacao": "30/05/2014",
+      "data_publicacao_dou": "16/12/2026",
+      "situacao": "vigente",
+      "ementa": "",
+      "arquivo": "data/normas/re/2014/re-2098.md"
+    },
+    {
       "id": "RE 2164/2014",
       "tipo": "RE",
       "numero": "2164",
@@ -147931,6 +148003,18 @@
       "situacao": "vigente",
       "ementa": "",
       "arquivo": "data/normas/re/2016/re-2892.md"
+    },
+    {
+      "id": "RE 3291/2016",
+      "tipo": "RE",
+      "numero": "3291",
+      "ano": "2016",
+      "data_ato": "08/12/2016",
+      "data_promulgacao": "08/12/2016",
+      "data_publicacao_dou": "16/12/2026",
+      "situacao": "vigente",
+      "ementa": "",
+      "arquivo": "data/normas/re/2016/re-3291.md"
     },
     {
       "id": "RE 3308/2016",
@@ -436509,6 +436593,18 @@
       "arquivo": "data/normas/re/2026/re-4886.md"
     },
     {
+      "id": "RE 4887/2026",
+      "tipo": "RE",
+      "numero": "4887",
+      "ano": "2026",
+      "data_ato": "14/12/2026",
+      "data_promulgacao": "14/12/2026",
+      "data_publicacao_dou": "16/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere petições referentes a pós-registro de produto de terapia avançada, conforme anexo.",
+      "arquivo": "data/normas/re/2026/re-4887.md"
+    },
+    {
       "id": "RE 4889/2026",
       "tipo": "RE",
       "numero": "4889",
@@ -436543,6 +436639,42 @@
       "situacao": "vigente",
       "ementa": "Autoriza a implementação das petições relacionadas à Coordenação de Pesquisa Clínica em Medicamentos e Produtos Biológicos, por decurso de prazo, conforme anexo.",
       "arquivo": "data/normas/re/2026/re-4890.md"
+    },
+    {
+      "id": "RE 4892/2026",
+      "tipo": "RE",
+      "numero": "4892",
+      "ano": "2026",
+      "data_ato": "15/12/2026",
+      "data_promulgacao": "15/12/2026",
+      "data_publicacao_dou": "16/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere o pedido de Alteração de Autorização de Funcionamento de Empresas nos setores de saneantes, produtos para saúde, medicamentos, insumos farmacêuticos, cosméticos e farmácias e drogarias, conforme os motivos especificados no anexo desta Resolução.",
+      "arquivo": "data/normas/re/2026/re-4892.md"
+    },
+    {
+      "id": "RE 4893/2026",
+      "tipo": "RE",
+      "numero": "4893",
+      "ano": "2026",
+      "data_ato": "15/12/2026",
+      "data_promulgacao": "15/12/2026",
+      "data_publicacao_dou": "16/12/2026",
+      "situacao": "vigente",
+      "ementa": "Indefere o pedido de Alteração de Autorização de Funcionamento de Empresas nos setores de saneantes, produtos para saúde, medicamentos, insumos farmacêuticos, cosméticos e farmácias e drogarias, conforme os motivos especificados no anexo desta Resolução.",
+      "arquivo": "data/normas/re/2026/re-4893.md"
+    },
+    {
+      "id": "RE 4894/2026",
+      "tipo": "RE",
+      "numero": "4894",
+      "ano": "2026",
+      "data_ato": "15/12/2026",
+      "data_promulgacao": "15/12/2026",
+      "data_publicacao_dou": "16/12/2026",
+      "situacao": "vigente",
+      "ementa": "Cancela a Autorização de Funcionamento a empresas dos setores de comércio de alimentos, cosméticos, perfumes, produtos de higiene e saúde, e dispensação de medicamentos, conforme especificações no anexo desta Resolução.",
+      "arquivo": "data/normas/re/2026/re-4894.md"
     },
     {
       "id": "RE 49/2026",
@@ -539481,6 +539613,11 @@
       "relacao": "cita"
     },
     {
+      "source": "RE 2098/2014",
+      "target": "RE 2098/2014",
+      "relacao": "cita"
+    },
+    {
       "source": "RE 2164/2014",
       "target": "RE 2164/2014",
       "relacao": "cita"
@@ -539683,6 +539820,11 @@
     {
       "source": "RE 2892/2016",
       "target": "RE 2892/2016",
+      "relacao": "cita"
+    },
+    {
+      "source": "RE 3291/2016",
+      "target": "RE 3291/2016",
       "relacao": "cita"
     },
     {
