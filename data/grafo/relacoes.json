@@ -55017,15 +55017,27 @@
       "arquivo": "data/normas/cpb/2026/cpb-1441.md"
     },
     {
-      "id": "CPB 1818/2026",
+      "id": "CPB 1442/2026",
       "tipo": "CPB",
-      "numero": "1818",
+      "numero": "1442",
       "ano": "2026",
       "data_ato": "11/12/2026",
       "data_promulgacao": "11/12/2026",
       "data_publicacao_dou": "15/12/2026",
       "situacao": "vigente",
       "ementa": "Proposta de Instrução Normativa que altera a Instrução Normativa - IN nº 211, de 1º de março de 2023, que estabelece as funções tecnológicas, os limites máximos e as condições de uso para os aditivos alimentares e os coadjuvantes de tecnologia autorizados para uso em alimentos.",
+      "arquivo": "data/normas/cpb/2026/cpb-1442.md"
+    },
+    {
+      "id": "CPB 1818/2026",
+      "tipo": "CPB",
+      "numero": "1818",
+      "ano": "2026",
+      "situacao": "vigente",
+      "ementa": "Proposta de Instrução Normativa que altera a Instrução Normativa - IN nº 211, de 1º de março de 2023, que estabelece as funções tecnológicas, os limites máximos e as condições de uso para os aditivos alimentares e os coadjuvantes de tecnologia autorizados para uso em alimentos.",
+      "data_ato": "11/12/2026",
+      "data_promulgacao": "11/12/2026",
+      "data_publicacao_dou": "15/12/2026",
       "arquivo": "data/normas/cpb/2026/cpb-1818.md"
     },
     {
@@ -139523,6 +139535,18 @@
       "situacao": "vigente",
       "ementa": "Concede aposentadoria voluntária a servidor da Agência Nacional de Vigilância Sanitária - Anvisa, nos termos da legislação vigente, conforme especificado nesta Portaria.",
       "arquivo": "data/normas/portaria/2026/portaria-653.md"
+    },
+    {
+      "id": "PORTARIA 678/2026",
+      "tipo": "PORTARIA",
+      "numero": "678",
+      "ano": "2026",
+      "data_ato": "15/12/2026",
+      "data_promulgacao": "15/12/2026",
+      "data_publicacao_dou": "17/12/2026",
+      "situacao": "vigente",
+      "ementa": "Mantem a concessão de aposentadoria a servidor da Agência Nacional de Vigilância Sanitária - Anvisa, nos termos da legislação vigente, conforme especificado nesta Portaria.",
+      "arquivo": "data/normas/portaria/2026/portaria-678.md"
     },
     {
       "id": "PORTARIA 715/2026",
@@ -436677,6 +436701,42 @@
       "arquivo": "data/normas/re/2026/re-4894.md"
     },
     {
+      "id": "RE 4895/2026",
+      "tipo": "RE",
+      "numero": "4895",
+      "ano": "2026",
+      "data_ato": "16/12/2026",
+      "data_promulgacao": "16/12/2026",
+      "data_publicacao_dou": "17/12/2026",
+      "situacao": "vigente",
+      "ementa": "Defere o pedido de Alteração de Autorização de Funcionamento de Empresas nos setores de saneantes, produtos para saúde, medicamentos, insumos farmacêuticos, cosméticos e farmácias e drogarias, conforme os motivos especificados no anexo desta Resolução.",
+      "arquivo": "data/normas/re/2026/re-4895.md"
+    },
+    {
+      "id": "RE 4896/2026",
+      "tipo": "RE",
+      "numero": "4896",
+      "ano": "2026",
+      "data_ato": "16/12/2026",
+      "data_promulgacao": "16/12/2026",
+      "data_publicacao_dou": "17/12/2026",
+      "situacao": "vigente",
+      "ementa": "Indefere o pedido de Alteração de Autorização de Funcionamento de Empresas nos setores de saneantes, produtos para saúde, medicamentos, insumos farmacêuticos, cosméticos e farmácias e drogarias, conforme os motivos especificados no anexo desta Resolução.",
+      "arquivo": "data/normas/re/2026/re-4896.md"
+    },
+    {
+      "id": "RE 4897/2026",
+      "tipo": "RE",
+      "numero": "4897",
+      "ano": "2026",
+      "data_ato": "16/12/2026",
+      "data_promulgacao": "16/12/2026",
+      "data_publicacao_dou": "17/12/2026",
+      "situacao": "vigente",
+      "ementa": "Cancela a Autorização de Funcionamento a empresas dos setores de comércio de alimentos, cosméticos, perfumes, produtos de higiene e saúde, e dispensação de medicamentos, conforme especificações no anexo desta Resolução.",
+      "arquivo": "data/normas/re/2026/re-4897.md"
+    },
+    {
       "id": "RE 49/2026",
       "tipo": "RE",
       "numero": "49",
@@ -484725,6 +484785,16 @@
     {
       "source": "CPB 1441/2026",
       "target": "TAP 119/2021",
+      "relacao": "cita"
+    },
+    {
+      "source": "CPB 1442/2026",
+      "target": "CPB 1818/2026",
+      "relacao": "cita"
+    },
+    {
+      "source": "CPB 1442/2026",
+      "target": "TAP 50/2023",
       "relacao": "cita"
     },
     {
