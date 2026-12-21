@@ -447937,6 +447937,90 @@
       "arquivo": "data/normas/tap/2026/tap-66.md"
     },
     {
+      "id": "TAP 67/2026",
+      "tipo": "TAP",
+      "numero": "67",
+      "ano": "2026",
+      "data_ato": "18/12/2026",
+      "data_promulgacao": "18/12/2026",
+      "data_publicacao_dou": "18/12/2026",
+      "situacao": "vigente",
+      "ementa": "Abertura única de Processo Administrativo de Regulação para atualização periódica da lista de medicamentos liberados para importação em caráter excepcional de que trata a Resolução da Diretoria Colegiada - RDC nº 8, de 28 de fevereiro de 2014.",
+      "arquivo": "data/normas/tap/2026/tap-67.md"
+    },
+    {
+      "id": "TAP 68/2026",
+      "tipo": "TAP",
+      "numero": "68",
+      "ano": "2026",
+      "data_ato": "18/12/2026",
+      "data_promulgacao": "18/12/2026",
+      "data_publicacao_dou": "18/12/2026",
+      "situacao": "vigente",
+      "ementa": "Abertura de Processo Administrativo de Regulação para dispor sobre medidas excepcionais e temporárias para a otimização da fila de análise de anuência em pesquisa clínica e de pedidos de registro e pós-registro de medicamentos e produtos biológicos, com vistas à redução do passivo regulatório.",
+      "arquivo": "data/normas/tap/2026/tap-68.md"
+    },
+    {
+      "id": "TAP 69/2026",
+      "tipo": "TAP",
+      "numero": "69",
+      "ano": "2026",
+      "data_ato": "19/12/2026",
+      "data_promulgacao": "19/12/2026",
+      "data_publicacao_dou": "19/12/2026",
+      "situacao": "vigente",
+      "ementa": "Abertura de Processo Administrativo de Regulação para alterar a Instrução Normativa (IN) nº 411, de 17 de dezembro de 2025, que dispõe sobre o controle de resíduos de agrotóxicos e afins em fitoterápicos.",
+      "arquivo": "data/normas/tap/2026/tap-69.md"
+    },
+    {
+      "id": "TAP 70/2026",
+      "tipo": "TAP",
+      "numero": "70",
+      "ano": "2026",
+      "data_ato": "19/12/2026",
+      "data_promulgacao": "19/12/2026",
+      "data_publicacao_dou": "19/12/2026",
+      "situacao": "vigente",
+      "ementa": "Abertura de Processo Administrativo de Regulação para alterar a Resolução da Diretoria Colegiada - RDC nº 885, de 10/07/2024, que dispõe sobre projeto piloto com diretrizes transitórias para implementação da bula digital, permitindo a dispensa opcional da bula impressa em embalagens de medicamentos, com garantia de seu fornecimento mediante solicitação do estabelecimento de saúde, do profissional prescritor ou do paciente.",
+      "arquivo": "data/normas/tap/2026/tap-70.md"
+    },
+    {
+      "id": "TAP 71/2026",
+      "tipo": "TAP",
+      "numero": "71",
+      "ano": "2026",
+      "data_ato": "19/12/2026",
+      "data_promulgacao": "19/12/2026",
+      "data_publicacao_dou": "19/12/2026",
+      "situacao": "vigente",
+      "ementa": "Abertura de Processo Administrativo de Regulação para prorrogar a vigência da Resolução da Diretoria Colegiada - RDC nº 823, de 19 de outubro de 2023, que institui o projeto piloto de implementação do procedimento de avaliação otimizada, baseado em critérios de risco, para confirmação da adequação aos requisitos sanitários da documentação submetida à Anvisa em petições de registro e de mudanças pós-registro de medicamentos.",
+      "arquivo": "data/normas/tap/2026/tap-71.md"
+    },
+    {
+      "id": "TAP 72/2026",
+      "tipo": "TAP",
+      "numero": "72",
+      "ano": "2026",
+      "data_ato": "21/12/2026",
+      "data_promulgacao": "21/12/2026",
+      "data_publicacao_dou": "21/12/2026",
+      "situacao": "vigente",
+      "ementa": "Abertura de Processo Administrativo de Regulação para alterar a Resolução da Diretoria Colegiada - RDC nº 751, de 15 de setembro de 2022 que dispõe sobre a classificação de risco, os regimes de notificação e de registro, e os requisitos de rotulagem e instruções de uso de dispositivos médicos.",
+      "arquivo": "data/normas/tap/2026/tap-72.md"
+    },
+    {
+      "id": "TAP 73/2026",
+      "tipo": "TAP",
+      "numero": "73",
+      "ano": "2026",
+      "data_ato": "21/12/2026",
+      "data_promulgacao": "21/12/2026",
+      "data_publicacao_dou": "21/12/2026",
+      "situacao": "vigente",
+      "ementa": "Abertura de Processo Administrativo de Regulação para alterar a Resolução da Diretoria Colegiada - RDC nº 830, de 6 de dezembro de 2023 que dispõe sobre a classificação de risco, os regimes de notificação e de registro e os requisitos de rotulagem e instruções de uso de dispositivos médicos para diagnóstico in vitro, inclusive seus instrumentos.",
+      "arquivo": "data/normas/tap/2026/tap-73.md"
+    },
+    {
       "id": "TAP 9/2026",
       "tipo": "TAP",
       "numero": "9",
@@ -719303,8 +719387,68 @@
       "relacao": "cita"
     },
     {
+      "source": "TAP 67/2026",
+      "target": "DEP 153/2026",
+      "relacao": "cita"
+    },
+    {
+      "source": "TAP 67/2026",
+      "target": "IN 482/2026",
+      "relacao": "cita"
+    },
+    {
+      "source": "TAP 68/2026",
+      "target": "DEP 154/2026",
+      "relacao": "cita"
+    },
+    {
+      "source": "TAP 68/2026",
+      "target": "RDC 1049/2026",
+      "relacao": "cita"
+    },
+    {
+      "source": "TAP 69/2026",
+      "target": "DEP 155/2026",
+      "relacao": "cita"
+    },
+    {
+      "source": "TAP 69/2026",
+      "target": "IN 483/2026",
+      "relacao": "cita"
+    },
+    {
       "source": "TAP 7/2026",
       "target": "DEP 8/2026",
+      "relacao": "cita"
+    },
+    {
+      "source": "TAP 70/2026",
+      "target": "DEP 156/2026",
+      "relacao": "cita"
+    },
+    {
+      "source": "TAP 70/2026",
+      "target": "RDC 1050/2026",
+      "relacao": "cita"
+    },
+    {
+      "source": "TAP 71/2026",
+      "target": "DEP 157/2026",
+      "relacao": "cita"
+    },
+    {
+      "source": "TAP 71/2026",
+      "target": "RDC 1051/2026",
+      "relacao": "cita"
+    },
+    {
+      "source": "TAP 72/2026",
+      "target": "DEP 159/2026",
+      "relacao": "cita"
+    },
+    {
+      "source": "TAP 73/2026",
+      "target": "DEP 160/2026",
       "relacao": "cita"
     },
     {
