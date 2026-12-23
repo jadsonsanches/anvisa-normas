@@ -1,6 +1,6 @@
 {
-  "totalNormas": 36600,
-  "vigentes": 36206,
+  "totalNormas": 36622,
+  "vigentes": 36228,
   "revogadas": 394,
   "porTipo": {
     "AAP": 1,
@@ -70,12 +70,12 @@
     "PEN": 28,
     "PIM": 1,
     "PLA": 3,
-    "PORTARIA": 2256,
+    "PORTARIA": 2260,
     "PRD": 1,
     "PRF": 2,
     "PRG": 72,
     "RDC": 453,
-    "RE": 24559,
+    "RE": 24577,
     "REC": 1,
     "REQ": 1,
     "RLT": 13,
