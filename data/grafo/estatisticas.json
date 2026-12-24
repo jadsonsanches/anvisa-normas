@@ -1,6 +1,6 @@
 {
-  "totalNormas": 36635,
-  "vigentes": 36241,
+  "totalNormas": 36637,
+  "vigentes": 36243,
   "revogadas": 394,
   "porTipo": {
     "AAP": 1,
@@ -80,7 +80,7 @@
     "REQ": 1,
     "RLT": 13,
     "RQS": 13,
-    "TAP": 392,
+    "TAP": 394,
     "TCM": 49,
     "TCP": 1,
     "TMS": 4,
@@ -88,5 +88,5 @@
     "VAC": 48,
     "VTO": 751
   },
-  "totalRelacoes": 53166
+  "totalRelacoes": 53168
 }
